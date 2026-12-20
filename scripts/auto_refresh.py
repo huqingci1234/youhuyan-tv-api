@@ -11,7 +11,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 UA = "Youhuyan-TV-API-Refresh/3.0"
 ALLOWED_HOSTS = {"raw.githubusercontent.com"}
-EXCLUDE = re.compile(r"直播|网盘|云盘|夸克|阿里云|百度网盘|UC网盘|音乐|听书|有声|体育|EPG|电视台|成人|色情|情色|伦理片|AV片|成人视频|成人影院|福利姬|国产自拍|无码|有码|porn|hentai|jav\\b|uncensored|erotic|sex\\s*film|淫水机|黄\\s*av|老色逼|色逼", re.I)
+EXCLUDE = re.compile(r"直播|网盘|云盘|夸克|阿里云|百度网盘|UC网盘|音乐|听书|有声|体育|EPG|电视台|成人|色情|情色|伦理片|AV片|成人视频|成人影院|福利姬|国产自拍|无码|有码|porn|hentai|jav\b|uncensored|erotic|sex\s*film|淫水机|黄\s*av|老色逼|色逼|澳门博彩|博彩|赌博|赌场|娱乐城|葡京|威尼斯人|金沙赌场|六合彩|赌球|博彩网|casino|betting|\bbet\b|gambling|slot\s*game", re.I)
 
 
 def get(url):
@@ -105,7 +105,7 @@ def main():
                         suffix += 1
                 item = {
                     "key": key,
-                    "name": str(raw.get("name") or key),
+                    "name": (("4K候选｜" + str(raw.get("name") or key)) if src.get("id") == "4k_candidates" else str(raw.get("name") or key)),
                     "type": int(raw.get("type", 1)),
                     "api": api,
                     "searchable": int(raw.get("searchable", 1) or 1),
