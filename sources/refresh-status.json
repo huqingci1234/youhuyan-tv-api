@@ -1,17 +1,68 @@
 {
-  "updated_at": "2026-12-20T18:55:31Z",
-  "mode": "curated_4k_only",
-  "automatic_import": false,
+  "updated_at": "2026-12-20T18:56:50Z",
+  "mode": "vod_only",
+  "sources": [
+    {
+      "id": "niubihu",
+      "name": "牛虎 TVBox",
+      "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
+      "state": "refreshed",
+      "upstream_sites": 197,
+      "added_vod_sites": 20,
+      "skipped_spider_or_other_types": 175,
+      "skipped_live_cloud_music_or_excluded": 0,
+      "skipped_invalid_api": 0
+    },
+    {
+      "id": "tvboxorg",
+      "name": "TVboxorg 接口汇总",
+      "url": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json",
+      "state": "refreshed",
+      "upstream_sites": 160,
+      "added_vod_sites": 16,
+      "skipped_spider_or_other_types": 141,
+      "skipped_live_cloud_music_or_excluded": 0,
+      "skipped_invalid_api": 0
+    },
+    {
+      "id": "tvboxagg",
+      "name": "TVBox 每日点播聚合",
+      "url": "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3/%E7%82%B9%E6%92%AD%E5%90%88%E9%9B%86.json",
+      "state": "refreshed",
+      "upstream_sites": 1830,
+      "added_vod_sites": 46,
+      "skipped_spider_or_other_types": 1767,
+      "skipped_live_cloud_music_or_excluded": 3,
+      "skipped_invalid_api": 0
+    },
+    {
+      "id": "fswws",
+      "name": "fswws TVBox 自动更新",
+      "url": "https://raw.githubusercontent.com/fswws/tvbox-source/main/tvbox.json",
+      "state": "refreshed",
+      "upstream_sites": 26,
+      "added_vod_sites": 8,
+      "skipped_spider_or_other_types": 10,
+      "skipped_live_cloud_music_or_excluded": 0,
+      "skipped_invalid_api": 0
+    },
+    {
+      "id": "tianxie",
+      "name": "天蝎 TVBox 点播配置",
+      "url": "https://raw.githubusercontent.com/tianxieXZ/tvbox-config/main/tvbox-lite.json",
+      "state": "refreshed",
+      "upstream_sites": 214,
+      "added_vod_sites": 8,
+      "skipped_spider_or_other_types": 175,
+      "skipped_live_cloud_music_or_excluded": 0,
+      "skipped_invalid_api": 0
+    }
+  ],
   "summary": {
-    "legacy_sites_preserved": 53,
-    "legacy_parses_preserved": 21,
-    "legacy_lives_preserved": 17,
-    "legacy_rules_preserved": 8,
-    "verified_4k_sources": 0,
-    "required_resolutions": [
-      "3840x2160",
-      "3840x1610"
-    ]
-  },
-  "note": "HTTP reachability or a 4K label is not proof. Only add a source after search, detail, playback and actual stream-resolution verification."
+    "vod_sites_total": 151,
+    "vod_sites_added_this_run": 98,
+    "automatic_removal": false,
+    "other_sections_changed": false,
+    "note": "Only direct VOD API sites (type 0/1) are imported. No live, spider/JAR, parser, or cloud-drive entries are imported. Existing entries are retained."
+  }
 }
