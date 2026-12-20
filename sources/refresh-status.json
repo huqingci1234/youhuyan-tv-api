@@ -1,98 +1,22 @@
 {
-  "updated_at": "2026-12-20T12:37:10Z",
+  "updated_at": "2026-12-20T12:50:00Z",
   "source_files": [
-    {
-      "repo": "Inliang/tvbox",
-      "path": "docs/data/configs.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "Inliang/tvbox",
-      "path": "docs/data/sites.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "Inliang/tvbox",
-      "path": "scripts/candidates.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "niubihu1/tvbox",
-      "path": "tv8.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
     {
       "repo": "cluntop/tvbox",
       "path": "box.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "cluntop/tvbox",
-      "path": "fun.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "cluntop/tvbox",
-      "path": "jsm.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "cluntop/tvbox",
-      "path": "test.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "yhqmlt765/yhqmlt765.github.io",
-      "path": "api.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "yhqmlt765/yhqmlt765.github.io",
-      "path": "dj.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "yhqmlt765/yhqmlt765.github.io",
-      "path": "vip.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "yhqmlt765/yhqmlt765.github.io",
-      "path": "4kapi.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "hebijunge/tvbox-config",
-      "path": "raw/vod/tvbox~53fc23.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "repo": "hebijunge/tvbox-config",
-      "path": "raw/vod/tvbox~fafc72.json",
-      "state": "error",
-      "error": "HTTP Error 401: Unauthorized"
+      "state": "imported",
+      "license": "MIT",
+      "added": 29,
+      "note": "已导入 29 个去重 HTTPS type-1 CMS 站点条目；等待自动健康检测及客户端播放验证。"
     }
   ],
   "checks": {},
   "summary": {
-    "sites": 0,
+    "sites": 29,
     "parses": 0,
     "lives": 0,
     "rules": 0,
     "removed_after_3_failures": 0,
-    "note": "HTTP reachability only; does not prove a playable stream or 4K resolution."
+    "note": "29 个站点已写入主配置。尚未完成逐条播放验证；HTTP/JSON健康检测也不等于内容授权或真实画质证明。"
   }
 }
