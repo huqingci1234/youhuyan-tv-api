@@ -46,12 +46,13 @@ jobs:
           SDKMANAGER="$(find "$SDK_ROOT/cmdline-tools" -type f -name sdkmanager | sort -V | tail -n 1)"
           test -x "$SDKMANAGER"
           yes | "$SDKMANAGER" --licenses >/dev/null || true
-          "$SDKMANAGER" --install "platform-tools" "platforms;android-37"
+          "$SDKMANAGER" --install "platform-tools" "platforms;android-36" "build-tools;36.0.0"
 
       - name: Inject our independent spider class
         run: |
           mkdir -p catvod-sdk/app/src/main/java/com/github/catvod/spider
           cp project/spider/src/main/java/com/github/catvod/spider/Youhuyan.java catvod-sdk/app/src/main/java/com/github/catvod/spider/Youhuyan.java
+          sed -i 's/compileSdk = "37"/compileSdk = "36"/; s/targetSdk = "37"/targetSdk = "36"/' catvod-sdk/gradle/libs.versions.toml
 
       - name: Build and verify JAR
         working-directory: catvod-sdk
