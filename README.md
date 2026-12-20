@@ -24,3 +24,12 @@
 - 个人联系 QQ：**295958494**
 
 维护：尤湖沿科技
+
+
+## 尤湖沿专用 Spider（首个测试构建）
+
+- JAR：https://huqingci1234.github.io/youhuyan-tv-api/jar/youhuyan-spider.jar
+- SHA-256：https://huqingci1234.github.io/youhuyan-tv-api/jar/youhuyan-spider.jar.sha256
+- 源码与兼容说明：`spider/README.md`
+
+当前 0.1.0 已完成自动编译和基础结构检查；尚未完成各播放器真机加载、搜索、详情和播放测试。不要将“构建成功”理解为“所有播放器已兼容”。现有 `tvbox.json` 未自动切换到新 JAR，避免影响旧播放器和原有站点。
