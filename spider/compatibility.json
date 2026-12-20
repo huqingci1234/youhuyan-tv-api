@@ -12,7 +12,7 @@
       "player": "FongMi影视",
       "jar": "planned",
       "javascript": "planned",
-      "status": "待构建与实测"
+      "status": "待确认具体版本并实测"
     },
     {
       "player": "影视仓",
@@ -24,7 +24,7 @@
       "player": "TVBox各分支",
       "jar": "unverified",
       "javascript": "varies-by-fork",
-      "status": "分支差异较大，逐个适配"
+      "status": "待确认具体版本并实测"
     },
     {
       "player": "EasyBox",
@@ -43,5 +43,12 @@
     "universalJarClaim": false,
     "requireDevicePlaybackTest": true,
     "preferJsonFallback": true
+  },
+  "build": {
+    "version": "0.1.0",
+    "status": "compiled",
+    "artifact": "https://huqingci1234.github.io/youhuyan-tv-api/jar/youhuyan-spider.jar",
+    "sha256": "3e406dde569a0fd7473844f81236652f1d634bb9194d665c44588d0f40bb6949",
+    "deviceTests": "pending"
   }
 }
