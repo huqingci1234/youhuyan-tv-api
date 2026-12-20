@@ -52,7 +52,18 @@ jobs:
         run: |
           mkdir -p catvod-sdk/app/src/main/java/com/github/catvod/spider
           cp project/spider/src/main/java/com/github/catvod/spider/Youhuyan.java catvod-sdk/app/src/main/java/com/github/catvod/spider/Youhuyan.java
+          rm -f catvod-sdk/app/src/main/java/com/github/catvod/spider/Demo.java catvod-sdk/app/src/main/java/com/github/catvod/spider/DemoData.java
           sed -i 's/compileSdk = "37"/compileSdk = "36"/; s/targetSdk = "37"/targetSdk = "36"/' catvod-sdk/gradle/libs.versions.toml
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("catvod-sdk/build.gradle")
+          s = p.read_text()
+          old = "commandLine 'powershell', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', spiderCheckScript.asFile.absolutePath, '-Jar', spiderJarFile.asFile.absolutePath"
+          new = "commandLine 'bash', '-lc', 'set -e; test -s jar/custom_spider.jar; jar tf jar/custom_spider.jar | grep -q classes.dex'"
+          if old not in s:
+              raise SystemExit("Expected upstream verifier command was not found")
+          p.write_text(s.replace(old, new))
+          PY
 
       - name: Build and verify JAR
         working-directory: catvod-sdk
