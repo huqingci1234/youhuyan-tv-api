@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071827">
+<title>尤湖沿影视 · 在线接口中心</title>
+<style>
+:root{color-scheme:dark;--bg:#071827;--panel:#10283a;--line:#24516a;--cyan:#5ee7ef;--text:#eaf8ff;--muted:#a9c5d5}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:radial-gradient(ellipse at 15% 5%,#16445b 0,transparent 42%),radial-gradient(ellipse at 90% 85%,#3b285b 0,transparent 40%),var(--bg);padding:28px 16px}
+main{width:min(900px,100%);margin:0 auto}.hero{padding:34px 28px;border:1px solid #34718a;border-radius:24px;background:linear-gradient(130deg,#102d42eF,#14233beF);box-shadow:0 20px 70px #0005;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;inset:-80% -20%;background:linear-gradient(110deg,transparent 42%,#6beaf01a 50%,transparent 58%);animation:shine 8s linear infinite;pointer-events:none}@keyframes shine{to{transform:translateX(35%)}}h1{font-size:clamp(28px,6vw,46px);margin:0 0 10px}p{line-height:1.75;color:var(--muted)}.tag{color:var(--cyan);letter-spacing:.14em;font-size:12px;font-weight:700}.panel{margin-top:18px;padding:22px;border:1px solid var(--line);border-radius:18px;background:#0d2233d9}.entry{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid #234457}.entry:last-child{border:0}.entry strong{display:block}.url{font-size:13px;color:#8cecf1;overflow-wrap:anywhere;margin-top:6px}a{color:#8cecf1;text-decoration:none}a:hover{text-decoration:underline}.copy{border:1px solid #4b9cac;background:#12384b;color:#eaffff;border-radius:10px;padding:9px 13px;font-size:14px;cursor:pointer}.status{display:inline-block;padding:5px 10px;border-radius:99px;background:#49371b;color:#ffd98a;font-size:12px}.foot{text-align:center;font-size:12px;margin:26px 0;color:#83a6b8}@media(prefers-reduced-motion:reduce){.hero:after{animation:none}}
+</style>
+</head>
+<body><main>
+<section class="hero">
+<div class="tag">YOUHUYAN · TV API HUB</div>
+<h1>尤湖沿影视在线接口中心</h1>
+<p>独立接口总仓 · 统一入口 · 持续维护<br>以后新编写、经检查可用的影视应用配置统一收录于此。旧接口不会自动搬入。</p>
+<p><span class="status">初始化阶段 · 暂无已验证片源</span></p>
+</section>
+<section class="panel">
+<h2>统一导入入口</h2>
+<div class="entry"><div><strong>TVBox / OK影视 JSON 配置</strong><div class="url">https://huqingci1234.github.io/youhuyan-tv-api/tvbox.json</div></div><button class="copy" data-copy="https://huqingci1234.github.io/youhuyan-tv-api/tvbox.json">复制地址</button></div>
+<div class="entry"><div><strong>GitHub 原始文件备用地址</strong><div class="url">https://raw.githubusercontent.com/huqingci1234/youhuyan-tv-api/main/tvbox.json</div></div><button class="copy" data-copy="https://raw.githubusercontent.com/huqingci1234/youhuyan-tv-api/main/tvbox.json">复制地址</button></div>
+</section>
+<section class="panel">
+<h2>维护说明</h2>
+<p>新增接口前会先检查重复项，并记录来源与检查情况。只收录公开且获准使用的配置；不保证第三方站点长期在线，也不会把未经验证的地址标成可用。</p>
+<p>维护：尤湖沿科技　·　QQ群：571111598</p>
+<p><a href="https://github.com/huqingci1234/youhuyan-tv-api">查看 GitHub 仓库</a>　·　<a href="https://github.com/huqingci1234/youhuyan-tv-api/blob/main/CHANGELOG.md">查看更新记录</a></p>
+</section>
+<div class="foot">YOUHUYAN GLOBAL GROUP · 在线配置由仓库文件更新</div>
+</main>
+<script>
+document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",async()=>{const t=b.dataset.copy;try{await navigator.clipboard.writeText(t);b.textContent="已复制";}catch(e){b.textContent="请长按复制";}}));
+</script>
+</body></html>
