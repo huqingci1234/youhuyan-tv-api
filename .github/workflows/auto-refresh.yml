@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - "sources/auto-sources.json"
+      - "4k.json"
+      - "README.md"
       - "scripts/auto_refresh.py"
       - ".github/workflows/auto-refresh.yml"
 
@@ -43,6 +45,7 @@ jobs:
         run: |
           python scripts/auto_refresh.py
           python -m json.tool tvbox.json > /dev/null
+          python -m json.tool 4k.json > /dev/null
           python -m json.tool sources/refresh-status.json > /dev/null
           echo "JSON 格式检查通过"
 
