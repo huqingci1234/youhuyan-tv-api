@@ -11,8 +11,8 @@
 不能承诺一个 Android JAR 在所有 TVBox 分支上通用：不同播放器可能使用不同 CatVod SDK、类加载器、Android API、QuickJS 运行时和返回字段约定。采用分层适配：
 
 1. **标准 JSON/CMS 层**：普通播放器优先使用 type 0/1，覆盖面最大。
-2. **Java Spider JAR 层**：Android 播放器使用标准 `com.github.catvod.spider.*` / CatVod Spider 接口；先以 FongMi/CatVod 作为基准构建，再逐个验证影视仓、TVBox、EasyBox、OK影视等分支。
-3. **JavaScript Spider 层**：对支持 QuickJS Spider 的播放器提供 JS 适配，作为不支持目标 JAR 的兼容路径。
+2. **Java Spider JAR 层**：Android 播放器使用标准 `com.github.catvod.spider.*` / CatVod Spider 接口；首个 `Youhuyan` JAR 已完成构建，再逐个验证影视仓、TVBox、EasyBox、OK影视等分支。
+3. **JavaScript Spider 层**：已加入 `spider/js/youhuyan.js` 通用 CMS 适配器，对支持 QuickJS Spider 的播放器提供 JS 路径，作为不支持目标 JAR 的兼容补充。
 4. **能力探测与降级**：按播放器实际支持能力选择实现；不支持 JAR 的客户端回退 JSON/JS，不把 JAR 宣称为全平台通用。
 
 ## JAR 站点配置约定
@@ -41,3 +41,12 @@
 - TVBox Spider 接口说明：<https://github.com/bkhq/tvbox/blob/main/docs/SPIDER.md>
 
 上述项目只作为公开接口规范参考；本项目将维护自己的实现。
+
+
+## 当前构建产物
+
+- Java JAR：`https://huqingci1234.github.io/youhuyan-tv-api/jar/youhuyan-spider.jar`
+- SHA-256：`https://huqingci1234.github.io/youhuyan-tv-api/jar/youhuyan-spider.jar.sha256`
+- QuickJS：`https://huqingci1234.github.io/youhuyan-tv-api/spider/js/youhuyan.js`
+
+JAR 已成功编译并完成基础结构检查；JS 适配器已提交。播放器真机加载、搜索、详情和播放仍须逐个验证。
