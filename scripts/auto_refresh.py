@@ -9,9 +9,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://api.github.com"
 RAW = "https://raw.githubusercontent.com"
-TOKEN = os.getenv("GITHUB_TOKEN", "")
 HEADERS = {"Accept":"application/vnd.github+json","User-Agent":"Youhuyan-TV-API-Refresh/1.0"}
-if TOKEN: HEADERS["Authorization"] = "Bearer " + TOKEN
 ALLOW = set(json.loads((ROOT/"sources/auto-sources.json").read_text())["policy"]["license_allowlist"])
 def get(url, raw=False):
     h = {"User-Agent":HEADERS["User-Agent"]}
