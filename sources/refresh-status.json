@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:56:50Z",
+  "updated_at": "2026-12-20T18:57:15Z",
   "mode": "vod_only",
   "sources": [
     {
@@ -8,7 +8,7 @@
       "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
       "state": "refreshed",
       "upstream_sites": 197,
-      "added_vod_sites": 20,
+      "added_vod_sites": 0,
       "skipped_spider_or_other_types": 175,
       "skipped_live_cloud_music_or_excluded": 0,
       "skipped_invalid_api": 0
@@ -19,7 +19,7 @@
       "url": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json",
       "state": "refreshed",
       "upstream_sites": 160,
-      "added_vod_sites": 16,
+      "added_vod_sites": 0,
       "skipped_spider_or_other_types": 141,
       "skipped_live_cloud_music_or_excluded": 0,
       "skipped_invalid_api": 0
@@ -30,7 +30,7 @@
       "url": "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3/%E7%82%B9%E6%92%AD%E5%90%88%E9%9B%86.json",
       "state": "refreshed",
       "upstream_sites": 1830,
-      "added_vod_sites": 46,
+      "added_vod_sites": 0,
       "skipped_spider_or_other_types": 1767,
       "skipped_live_cloud_music_or_excluded": 3,
       "skipped_invalid_api": 0
@@ -41,7 +41,7 @@
       "url": "https://raw.githubusercontent.com/fswws/tvbox-source/main/tvbox.json",
       "state": "refreshed",
       "upstream_sites": 26,
-      "added_vod_sites": 8,
+      "added_vod_sites": 0,
       "skipped_spider_or_other_types": 10,
       "skipped_live_cloud_music_or_excluded": 0,
       "skipped_invalid_api": 0
@@ -52,7 +52,7 @@
       "url": "https://raw.githubusercontent.com/tianxieXZ/tvbox-config/main/tvbox-lite.json",
       "state": "refreshed",
       "upstream_sites": 214,
-      "added_vod_sites": 8,
+      "added_vod_sites": 0,
       "skipped_spider_or_other_types": 175,
       "skipped_live_cloud_music_or_excluded": 0,
       "skipped_invalid_api": 0
@@ -60,9 +60,9 @@
   ],
   "summary": {
     "vod_sites_total": 151,
-    "vod_sites_added_this_run": 98,
+    "vod_sites_added_this_run": 0,
     "automatic_removal": false,
-    "other_sections_changed": false,
-    "note": "Only direct VOD API sites (type 0/1) are imported. No live, spider/JAR, parser, or cloud-drive entries are imported. Existing entries are retained."
+    "live_section_removed": true,
+    "note": "Only direct VOD API sites (type 0/1) are imported. Live-TV entries are omitted; spider/JAR, parser, and cloud-drive entries are never imported. Existing VOD entries are retained."
   }
 }
