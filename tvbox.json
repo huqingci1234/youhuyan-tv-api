@@ -307,7 +307,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 100.0,
+        "health_score": 100,
         "latency_ms": 3
       }
     },
@@ -320,7 +320,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 100.0,
+        "health_score": 100,
         "latency_ms": 6
       }
     },
@@ -333,7 +333,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 100.0,
+        "health_score": 100,
         "latency_ms": 6
       }
     },
@@ -398,7 +398,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 100.0,
+        "health_score": 100,
         "latency_ms": 7
       }
     },
@@ -411,7 +411,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 100.0,
+        "health_score": 100,
         "latency_ms": 8
       }
     },
@@ -424,7 +424,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 100.0,
+        "health_score": 100,
         "latency_ms": 9
       }
     },
@@ -1078,16 +1078,6 @@
       "changeable": 1
     },
     {
-      "key": "laosebizy.com",
-      "name": "💕老色逼(直连)",
-      "type": 1,
-      "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-    {
       "key": "魔都影视",
       "name": "💝分享魔都",
       "type": 0,
@@ -1298,16 +1288,6 @@
       "changeable": 1
     },
     {
-      "key": "xrbsp.com",
-      "name": "淫水机",
-      "type": 0,
-      "api": "https://www.xrbsp.com/api/xml.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-    {
       "key": "暴风影视",
       "name": "暴风影视",
       "type": 0,
@@ -1332,16 +1312,6 @@
       "name": "🍊柚子资源",
       "type": 0,
       "api": "https://api.yzzy-api.com/inc/api.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "www.pgxdy.com",
-      "name": "黄AV",
-      "type": 0,
-      "api": "https://www.pgxdy.com/api/xml.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
