@@ -1,0 +1,148 @@
+{
+  "title": "尤湖沿影视接口发现目录",
+  "scan_window": {
+    "start": "2026-12-10",
+    "end": "2026-12-20",
+    "timezone": "UTC",
+    "inclusive": true
+  },
+  "generated_at": "2026-12-20",
+  "purpose": "记录在指定日期窗口内发现的第三方公开仓库及 JSON/接口文件，保留原作者来源链接。",
+  "policy": {
+    "mirror_status": "reference_only",
+    "reason": "公开可见不等于允许复制或重新分发；未发现明确再分发许可的配置只登记原始链接，不复制其 JSON 内容。",
+    "verification": "未逐条完成客户端播放验证；分辨率、免扫码、4K 等标签仅作来源描述，不能视为已实测保证。",
+    "exclusions": [
+      "成人内容配置",
+      "含个人 Cookie/账号凭据/私有令牌的配置",
+      "无法确认来源授权的播放资源"
+    ]
+  },
+  "repositories": [
+    {
+      "repository": "Inliang/tvbox",
+      "url": "https://github.com/Inliang/tvbox",
+      "observed_commits": 42,
+      "updated_files": [
+        {
+          "path": "docs/data/configs.json",
+          "url": "https://github.com/Inliang/tvbox/blob/main/docs/data/configs.json",
+          "raw": "https://raw.githubusercontent.com/Inliang/tvbox/main/docs/data/configs.json"
+        },
+        {
+          "path": "docs/data/sites.json",
+          "url": "https://github.com/Inliang/tvbox/blob/main/docs/data/sites.json",
+          "raw": "https://raw.githubusercontent.com/Inliang/tvbox/main/docs/data/sites.json"
+        },
+        {
+          "path": "lib/interface.txt",
+          "url": "https://github.com/Inliang/tvbox/blob/main/lib/interface.txt"
+        },
+        {
+          "path": "scripts/candidates.json",
+          "url": "https://github.com/Inliang/tvbox/blob/main/scripts/candidates.json",
+          "raw": "https://raw.githubusercontent.com/Inliang/tvbox/main/scripts/candidates.json",
+          "note": "包含公开接口候选清单；其中存在失效、非标准 JSON、需要特定客户端或尚未验证的地址。"
+        }
+      ]
+    },
+    {
+      "repository": "niubihu1/tvbox",
+      "url": "https://github.com/niubihu1/tvbox",
+      "observed_commits": 22,
+      "updated_files": [
+        {
+          "path": "1.json",
+          "url": "https://github.com/niubihu1/tvbox/blob/main/1.json",
+          "raw": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
+          "note": "包含本地代理地址、扩展参数；不直接并入通用配置。"
+        },
+        {
+          "path": "tv8.json",
+          "url": "https://github.com/niubihu1/tvbox/blob/main/tv8.json",
+          "raw": "https://raw.githubusercontent.com/niubihu1/tvbox/main/tv8.json"
+        },
+        {
+          "path": "live.txt",
+          "url": "https://github.com/niubihu1/tvbox/blob/main/live.txt",
+          "raw": "https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt"
+        }
+      ]
+    },
+    {
+      "repository": "cluntop/tvbox",
+      "url": "https://github.com/cluntop/tvbox",
+      "license": "MIT",
+      "observed_commits": "至少 100 条（GitHub 单页上限，需继续分页才能完整统计）",
+      "updated_files": [
+        {
+          "path": "box.json",
+          "url": "https://github.com/cluntop/tvbox/blob/main/box.json",
+          "raw": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json"
+        },
+        {
+          "path": "fun.json",
+          "url": "https://github.com/cluntop/tvbox/blob/main/fun.json",
+          "raw": "https://raw.githubusercontent.com/cluntop/tvbox/main/fun.json"
+        },
+        {
+          "path": "jsm.json",
+          "url": "https://github.com/cluntop/tvbox/blob/main/jsm.json",
+          "raw": "https://raw.githubusercontent.com/cluntop/tvbox/main/jsm.json"
+        },
+        {
+          "path": "test.json",
+          "url": "https://github.com/cluntop/tvbox/blob/main/test.json",
+          "raw": "https://raw.githubusercontent.com/cluntop/tvbox/main/test.json"
+        }
+      ]
+    },
+    {
+      "repository": "yhqmlt765/yhqmlt765.github.io",
+      "url": "https://github.com/yhqmlt765/yhqmlt765.github.io",
+      "observed_commits": 22,
+      "updated_files": [
+        {
+          "path": "api.json",
+          "url": "https://github.com/yhqmlt765/yhqmlt765.github.io/blob/main/api.json",
+          "raw": "https://raw.githubusercontent.com/yhqmlt765/yhqmlt765.github.io/main/api.json"
+        },
+        {
+          "path": "dj.json",
+          "url": "https://github.com/yhqmlt765/yhqmlt765.github.io/blob/main/dj.json",
+          "raw": "https://raw.githubusercontent.com/yhqmlt765/yhqmlt765.github.io/main/dj.json"
+        },
+        {
+          "path": "vip.json",
+          "url": "https://github.com/yhqmlt765/yhqmlt765.github.io/blob/main/vip.json",
+          "raw": "https://raw.githubusercontent.com/yhqmlt765/yhqmlt765.github.io/main/vip.json"
+        },
+        {
+          "path": "4kapi.json",
+          "url": "https://github.com/yhqmlt765/yhqmlt765.github.io/blob/main/4kapi.json",
+          "raw": "https://raw.githubusercontent.com/yhqmlt765/yhqmlt765.github.io/main/4kapi.json",
+          "note": "文件名称和条目描述包含 4K、免扫码标记；未独立验证播放权限、画质或长期可用性。"
+        }
+      ]
+    },
+    {
+      "repository": "hebijunge/tvbox-config",
+      "url": "https://github.com/hebijunge/tvbox-config",
+      "observed_commits": "指定日期窗口内有持续更新",
+      "updated_files": [
+        {
+          "path": "raw/vod/tvbox~53fc23.json",
+          "url": "https://github.com/hebijunge/tvbox-config/blob/main/raw/vod/tvbox~53fc23.json",
+          "note": "搜索结果中出现 1920x1080 壁纸地址；该标记描述壁纸尺寸，不等于影视流分辨率。"
+        },
+        {
+          "path": "raw/vod/tvbox~fafc72.json",
+          "url": "https://github.com/hebijunge/tvbox-config/blob/main/raw/vod/tvbox~fafc72.json",
+          "note": "搜索结果中出现 1920x1080 壁纸地址；该标记描述壁纸尺寸，不等于影视流分辨率。"
+        }
+      ],
+      "note": "仓库包含大量自动同步内容及成人分类；本目录只列相关普通配置文件，不整仓复制。"
+    }
+  ],
+  "next_stage": "对候选文件逐个检查 JSON 结构、依赖 jar/脚本、账号令牌、本地回环地址、重复站点、授权情况和真实播放可用性；通过检查后才合并进 tvbox.json。"
+}
