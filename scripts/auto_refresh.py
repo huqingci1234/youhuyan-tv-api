@@ -11,7 +11,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 UA = "Youhuyan-TV-API-Refresh/3.0"
 ALLOWED_HOSTS = {"raw.githubusercontent.com"}
-EXCLUDE = re.compile(r"直播|网盘|云盘|夸克|阿里云|百度网盘|UC网盘|音乐|听书|有声|体育|EPG|电视台|成人|色情|porn|sex", re.I)
+EXCLUDE = re.compile(r"直播|网盘|云盘|夸克|阿里云|百度网盘|UC网盘|音乐|听书|有声|体育|EPG|电视台|成人|色情|情色|伦理片|AV片|成人视频|成人影院|福利姬|国产自拍|无码|有码|porn|hentai|jav\\b|uncensored|erotic|sex\\s*film|淫水机|黄\\s*av|老色逼|色逼", re.I)
 
 
 def get(url):
