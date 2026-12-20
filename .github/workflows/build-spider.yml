@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "spider/**"
+      - "spider/src/**"
       - ".github/workflows/build-spider.yml"
 
 permissions:
