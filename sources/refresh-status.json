@@ -1,22 +1,456 @@
 {
-  "updated_at": "2026-12-20T12:50:00Z",
+  "updated_at": "2026-12-20T18:48:18Z",
   "source_files": [
     {
       "repo": "cluntop/tvbox",
       "path": "box.json",
       "state": "imported",
       "license": "MIT",
-      "added": 29,
-      "note": "已导入 29 个去重 HTTPS type-1 CMS 站点条目；等待自动健康检测及客户端播放验证。"
+      "added": 47
+    },
+    {
+      "repo": "xycvip/tvbox-ysc-config",
+      "path": "source/api.json",
+      "state": "skipped_license",
+      "license": "NOASSERTION"
+    },
+    {
+      "repo": "lylywayr/tv-matrix-core-tvbox-github-pages",
+      "path": "output/backups/20261220182211/tvbox.json",
+      "state": "imported",
+      "license": "MIT",
+      "added": 7
+    },
+    {
+      "repo": "lylywayr/tv-matrix-core-tvbox-github-pages",
+      "path": "output/backups/20261220182215/tvbox.json",
+      "state": "imported",
+      "license": "MIT",
+      "added": 5
+    },
+    {
+      "repo": "lylywayr/tv-matrix-core-tvbox-github-pages",
+      "path": "output/backups/20261220182349/tvbox.json",
+      "state": "imported",
+      "license": "MIT",
+      "added": 11
+    },
+    {
+      "repo": "jo32/tvbox-silicon",
+      "path": "Tools/yingxia-cli/templates/api/tvbox.json",
+      "state": "skipped_license",
+      "license": "GPL-3.0"
+    },
+    {
+      "repo": "jo32/tvbox-silicon",
+      "path": "Tools/yingxia-cli/templates/js/tvbox.json",
+      "state": "skipped_license",
+      "license": "GPL-3.0"
+    },
+    {
+      "repo": "jo32/tvbox-silicon",
+      "path": "Tools/yingxia-cli/templates/py/tvbox.json",
+      "state": "skipped_license",
+      "license": "GPL-3.0"
+    },
+    {
+      "repo": "ZHOUYU86/tvbox-sources",
+      "path": "catvod-spider/examples/config.json",
+      "state": "skipped_license",
+      "license": "NOASSERTION"
+    },
+    {
+      "repo": "ZHOUYU86/tvbox-sources",
+      "path": "catvod-spider/json/config.json",
+      "state": "skipped_license",
+      "license": "NOASSERTION"
+    },
+    {
+      "repo": "ZHOUYU86/tvbox-sources",
+      "path": "cl/box.json",
+      "state": "skipped_license",
+      "license": "NOASSERTION"
     }
   ],
-  "checks": {},
+  "checks": {
+    "360": {
+      "url": "https://360zy.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "ikun": {
+      "url": "https://ikunzyapi.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "创享": {
+      "url": "https://ys.cxkjg.cn/api/provide/vod/",
+      "http_status": 404,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "索尼": {
+      "url": "https://suoniapi.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "量子": {
+      "url": "https://lzzyapi.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "非凡": {
+      "url": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "无尽": {
+      "url": "https://api.wujinapi.me/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "金鹰": {
+      "url": "https://jyzyapi.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "新浪": {
+      "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "速播": {
+      "url": "https://subocj.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "优质": {
+      "url": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "樱花": {
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "黑木耳": {
+      "url": "https://json02.heimuer.xyz/api.php/provide/vod/",
+      "http_status": 403,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "暴风": {
+      "url": "https://apibfzy.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "旺旺": {
+      "url": "https://api.wwzy.tv/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "艾旦": {
+      "url": "https://www.lovedan.net/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "四个圈": {
+      "url": "https://pg.fenwe078.cf/api.php/provide/vod/",
+      "http_status": 0,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "茅台": {
+      "url": "https://mtzy.me/api.php/provide/vod/",
+      "http_status": 0,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "巨量": {
+      "url": "https://api.juliang.live/api/provide/vod/",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "魔都": {
+      "url": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "最大": {
+      "url": "https://api.zuidapi.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "光速": {
+      "url": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "如意": {
+      "url": "https://cj.rycjapi.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "极速": {
+      "url": "https://jszyapicj.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "牛牛": {
+      "url": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "百度": {
+      "url": "https://api.apibdzy.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "红牛": {
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "豪华": {
+      "url": "https://hhzyapi.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "鸭鸭": {
+      "url": "https://cj.yayazy.net/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "电影天堂": {
+      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
+      "http_status": 200,
+      "reachable": true,
+      "failures": 0,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "1113366074037676735": {
+      "url": "https://raw.githubusercontent.com/yw88075/tvbox/5df857abc263fda3c3e6cb1c285229f4d5e02230/yw.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "732165674283436887": {
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/8213bb046f4dce746b5f2ddcddb13a336d0b0d60/js.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "2859665130046934846": {
+      "url": "https://raw.githubusercontent.com/myhomebox/tv/c5142631f61c4e649bc615f5625066783ef38883/yt.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "4156385369980829393": {
+      "url": "https://www.yingm.cc/dm/dm.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "6145875860423682790": {
+      "url": "https://12586.kstore.space/123.txt",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "5047051457208428065": {
+      "url": "http://home.jundie.top:81/TVBox/yosakoi.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "1011916447763736555": {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "7469191045186362372": {
+      "url": "https://raw.githubusercontent.com/mcp2016/TVBox/848272f1eaf98a3e10042681919c2ad2fa92daea/pj.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "1237038439698752468": {
+      "url": "https://raw.githubusercontent.com/guot55/yg/d0879e44c351c7ede52709ae4194a0c1f692855f/jsm.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "6416034610698119419": {
+      "url": "https://raw.githubusercontent.com/zhanghong1983/tvboxzy/f8261b0d32e893aa9372fd385f5fb5c421fcdde2/XBPQ.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "4065858136911669134": {
+      "url": "https://dxawi.github.io/0/0.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "3313616529438167722": {
+      "url": "https://raw.githubusercontent.com/yueer59/Tvbox/74ee1483b67e73767fe67bf3a2d4d6502c4cafcd/api.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "5140283850236067573": {
+      "url": "https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "5737529260661327974": {
+      "url": "https://raw.githubusercontent.com/tiantaiyx/tvbox/d97a57c12bc0ac189cda5acfe530394e03d80371/0.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "580642588893497958": {
+      "url": "https://raw.githubusercontent.com/cnnbgo/tvbox/f2afa9065deb1c2c2341df2776abdc6b02c5913f/x.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "3972985738959595849": {
+      "url": "https://raw.githubusercontent.com/jak0099/dr/f2aa3691d11a6e198714fe14d445341576cba193/dr2.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "7704455798902381100": {
+      "url": "https://raw.githubusercontent.com/wlcmc1972/tvbox/15df8ab0379d8a2ee58c4b86a957e36e2f796337/t1.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "4802056962956460135": {
+      "url": "https://raw.githubusercontent.com/FreeDTV/FreeD/2511407b95ec434cf5d9e65f36aac63141c4a7ba/box.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "734118248117674466": {
+      "url": "https://raw.githubusercontent.com/CatVodTV/CatTV.github.io/337cd299e699ca0d49b7bf35e29b8b38068572d5/mj.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "7222468564188936708": {
+      "url": "https://raw.githubusercontent.com/liu673cn/box/bac55898bcd4710a46245e37646b48c6a16ef0bd/m.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "1659971185597547485": {
+      "url": "http://home.jundie.top:81/top98.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "4026127071194223902": {
+      "url": "https://raw.liucn.cc/box/m.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    },
+    "3641503524552858244": {
+      "url": "https://liu673cn.github.io/box/m.json",
+      "http_status": 200,
+      "reachable": false,
+      "failures": 1,
+      "last_checked": "2026-12-20T18:48:18Z"
+    }
+  },
   "summary": {
-    "sites": 29,
-    "parses": 0,
-    "lives": 0,
-    "rules": 0,
+    "sites": 53,
+    "parses": 21,
+    "lives": 17,
+    "rules": 8,
     "removed_after_3_failures": 0,
-    "note": "29 个站点已写入主配置。尚未完成逐条播放验证；HTTP/JSON健康检测也不等于内容授权或真实画质证明。"
+    "note": "HTTP reachability only; does not prove a playable stream or 4K resolution."
   }
 }
