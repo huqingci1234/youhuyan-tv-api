@@ -71,7 +71,7 @@ jobs:
           chmod +x gradlew
           ./gradlew --no-daemon spiderJar
           test -s jar/custom_spider.jar
-          jar tf jar/custom_spider.jar | grep -q 'com/github/catvod/spider/Youhuyan.class'
+          unzip -p jar/custom_spider.jar classes.dex | strings | grep -q 'Youhuyan'
           sha256sum jar/custom_spider.jar
 
       - name: Publish JAR and checksum
