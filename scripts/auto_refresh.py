@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh approved TVBox sources without deleting existing catalog entries."""
+"""Refresh approved public TVBox configs; import VOD API sites only."""
 import ipaddress
 import json
 import re
@@ -9,21 +9,21 @@ from urllib.request import Request, urlopen
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-API = "https://api.github.com"
-RAW = "https://raw.githubusercontent.com"
-UA = "Youhuyan-TV-API-Refresh/2.0"
+UA = "Youhuyan-TV-API-Refresh/3.0"
+ALLOWED_HOSTS = {"raw.githubusercontent.com"}
+EXCLUDE = re.compile(r"直播|网盘|云盘|夸克|阿里云|百度网盘|UC网盘|音乐|听书|有声|体育|EPG|电视台|成人|色情|porn|sex", re.I)
 
 
-def get(url, raw=False):
-    headers = {"User-Agent": UA}
-    if not raw:
-        headers["Accept"] = "application/vnd.github+json"
-    req = Request(url, headers=headers)
-    with urlopen(req, timeout=20) as response:
+def get(url):
+    p = urlparse(url)
+    if p.scheme != "https" or p.hostname not in ALLOWED_HOSTS or p.username or p.password:
+        raise ValueError("source URL is not an approved HTTPS raw GitHub host")
+    req = Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    with urlopen(req, timeout=30) as response:
         return response.read().decode("utf-8", "replace")
 
 
-def safe_url(value):
+def safe_api(value):
     if not isinstance(value, str) or any(ord(c) < 32 for c in value):
         return False
     try:
@@ -44,46 +44,8 @@ def safe_url(value):
         return False
 
 
-def clean(obj):
-    if isinstance(obj, dict):
-        out = {}
-        for k, v in obj.items():
-            low = k.lower()
-            if any(x in low for x in ("cookie", "token", "password", "passwd", "authorization", "secret")):
-                continue
-            if isinstance(v, str) and (low in ("api", "url", "ext", "parse", "playurl", "source") or low.endswith("_url")):
-                if not safe_url(v):
-                    continue
-            out[k] = clean(v)
-        return out
-    if isinstance(obj, list):
-        return [clean(x) for x in obj]
-    return obj
-
-
-def extract(obj):
-    if isinstance(obj, list):
-        return {"sites": [x for x in obj if isinstance(x, dict) and ("api" in x or ("key" in x and "name" in x))]}
-    if not isinstance(obj, dict):
-        return {}
-    aliases = {"sites": ("sites", "site", "vod"), "parses": ("parses", "parse"),
-               "lives": ("lives", "live"), "rules": ("rules",)}
-    result = {}
-    for target, keys in aliases.items():
-        for key in keys:
-            value = obj.get(key)
-            if isinstance(value, list):
-                result[target] = [x for x in value if isinstance(x, dict)]
-                break
-    return result
-
-
-def item_key(item):
-    api = str(item.get("api", "")).strip().lower()
-    return ("api", api) if api else (
-        str(item.get("key", "")).strip().lower(),
-        str(item.get("url", "")).strip().lower(),
-        str(item.get("name", "")).strip().lower())
+def site_identity(site):
+    return str(site.get("api", "")).strip().lower()
 
 
 def main():
@@ -91,51 +53,94 @@ def main():
     base_path = ROOT / "tvbox.json"
     status_path = ROOT / "sources/refresh-status.json"
     base = json.loads(base_path.read_text(encoding="utf-8"))
-    status = {"updated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-              "source_files": [], "summary": {}}
-    groups = ("sites", "parses", "lives", "rules")
-    merged = {g: list(base.get(g, [])) if isinstance(base.get(g, []), list) else [] for g in groups}
+    existing = base.get("sites", [])
+    if not isinstance(existing, list):
+        existing = []
+    merged = list(existing)
+    seen_api = {site_identity(x) for x in merged if isinstance(x, dict) and site_identity(x)}
+    seen_keys = {str(x.get("key", "")).strip() for x in merged if isinstance(x, dict)}
+    report = {
+        "updated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "mode": "vod_only",
+        "sources": [],
+        "summary": {}
+    }
 
     for src in cfg.get("sources", []):
-        repo, path = src["repo"], src["path"]
+        result = {"id": src.get("id"), "name": src.get("name"), "url": src.get("url")}
         try:
-            meta = json.loads(get(f"{API}/repos/{repo}"))
-            license_id = (meta.get("license") or {}).get("spdx_id", "NOASSERTION")
-            if license_id not in set(cfg.get("policy", {}).get("license_allowlist", [])):
-                status["source_files"].append({"repo": repo, "path": path, "state": "skipped_license", "license": license_id})
-                continue
-            branch = meta.get("default_branch") or "main"
-            payload = json.loads(get(f"{RAW}/{repo}/{branch}/{path}", raw=True))
-            extracted = extract(payload)
-            added = {g: 0 for g in groups}
-            for group, items in extracted.items():
-                for entry in items:
-                    label = " ".join(str(entry.get(k, "")) for k in ("name", "key", "api"))
-                    if re.search(r"成人|色情|porn|18\\+|sex|女优|肉视频|乱伦", label, re.I):
-                        continue
-                    item = clean(entry)
-                    if group == "sites" and not safe_url(item.get("api") or item.get("url")):
-                        continue
-                    key = item_key(item)
-                    if key in (("", "", ""), ("api", "")):
-                        continue
-                    if not any(item_key(old) == key for old in merged[group]):
-                        merged[group].append(item)
-                        added[group] += 1
-            status["source_files"].append({"repo": repo, "path": path, "state": "refreshed",
-                                           "license": license_id, "added": added})
+            payload = json.loads(get(src["url"]))
+            sites = payload.get("sites", []) if isinstance(payload, dict) else []
+            if not isinstance(sites, list):
+                raise ValueError("JSON has no sites array")
+            added = 0
+            skipped_type = 0
+            skipped_filter = 0
+            skipped_invalid = 0
+            for raw in sites:
+                if not isinstance(raw, dict):
+                    continue
+                # Direct CMS/API endpoints only. type 3 spiders depend on the
+                # upstream root spider/JAR and cannot safely be transplanted.
+                if str(raw.get("type", "")) not in ("0", "1"):
+                    skipped_type += 1
+                    continue
+                label = " ".join(str(raw.get(k, "")) for k in ("name", "key", "api"))
+                if EXCLUDE.search(label):
+                    skipped_filter += 1
+                    continue
+                api = raw.get("api") or raw.get("url")
+                if not safe_api(api):
+                    skipped_invalid += 1
+                    continue
+                identity = api.strip().lower()
+                if identity in seen_api:
+                    continue
+                key = str(raw.get("key") or src.get("id") or "vod").strip()
+                if key in seen_keys:
+                    key = f"{key}_{src.get('id', 'upstream')}"
+                    suffix = 2
+                    while key in seen_keys:
+                        key = f"{raw.get('key', 'vod')}_{src.get('id', 'upstream')}_{suffix}"
+                        suffix += 1
+                item = {
+                    "key": key,
+                    "name": str(raw.get("name") or key),
+                    "type": int(raw.get("type", 1)),
+                    "api": api,
+                    "searchable": int(raw.get("searchable", 1) or 1),
+                    "quickSearch": int(raw.get("quickSearch", 1) or 1),
+                    "filterable": int(raw.get("filterable", 1) or 1),
+                    "changeable": int(raw.get("changeable", 1) or 1)
+                }
+                merged.append(item)
+                seen_api.add(identity)
+                seen_keys.add(key)
+                added += 1
+            result.update({
+                "state": "refreshed",
+                "upstream_sites": len(sites),
+                "added_vod_sites": added,
+                "skipped_spider_or_other_types": skipped_type,
+                "skipped_live_cloud_music_or_excluded": skipped_filter,
+                "skipped_invalid_api": skipped_invalid
+            })
         except Exception as exc:
-            status["source_files"].append({"repo": repo, "path": path, "state": "error",
-                                           "error": str(exc)[:180]})
+            result.update({"state": "error", "error": str(exc)[:200]})
+        report["sources"].append(result)
 
-    # Keep every existing entry, even when a source is temporarily unreachable.
-    base.update(merged)
+    # Preserve all existing config sections; only append eligible VOD sites.
+    base["sites"] = merged
     base_path.write_text(json.dumps(base, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    status["summary"] = {g: len(merged[g]) for g in groups}
-    status["summary"]["automatic_removal"] = False
-    status["summary"]["note"] = "Refreshes allowlisted sources; never removes existing entries automatically. Reachability is not playback or 4K verification."
-    status_path.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(status["summary"], ensure_ascii=False))
+    report["summary"] = {
+        "vod_sites_total": len(merged),
+        "vod_sites_added_this_run": sum(x.get("added_vod_sites", 0) for x in report["sources"]),
+        "automatic_removal": False,
+        "other_sections_changed": False,
+        "note": "Only direct VOD API sites (type 0/1) are imported. No live, spider/JAR, parser, or cloud-drive entries are imported. Existing entries are retained."
+    }
+    status_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(report["summary"], ensure_ascii=False))
 
 
 if __name__ == "__main__":
