@@ -1,0 +1,12 @@
+{
+  "updated_at": null,
+  "source_files": [],
+  "checks": {},
+  "summary": {
+    "sites": 0,
+    "parses": 0,
+    "lives": 0,
+    "rules": 0,
+    "note": "等待首次自动刷新任务执行；HTTP 可访问不代表已验证实际播放。"
+  }
+}
