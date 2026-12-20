@@ -1,9 +1,12 @@
 {
   "policy": {
-    "license_allowlist": [
-      "MIT"
-    ],
-    "note": "Automatic third-party catalog imports are disabled. New 4K sources require independent authorization and actual stream-resolution verification."
+    "license_allowlist": ["MIT"],
+    "note": "Keep refreshing explicitly approved sources. Do not discover/import arbitrary repositories. Existing entries are never removed automatically; HTTP checks are status signals, not proof of playback."
   },
-  "sources": []
+  "sources": [
+    {
+      "repo": "cluntop/tvbox",
+      "path": "box.json"
+    }
+  ]
 }
