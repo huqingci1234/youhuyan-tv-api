@@ -1,0 +1,19 @@
+{
+  "spider": "https://huqingci1234.github.io/youhuyan-tv-api/jar/youhuyan-spider.jar",
+  "sites": [
+    {
+      "key": "csp_YouhuyanDemo",
+      "name": "尤湖沿演示源",
+      "type": 3,
+      "api": "csp_Youhuyan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "api": "https://example.org/api.php/provide/vod/",
+        "categoryMap": [],
+        "headers": {}
+      }
+    }
+  ]
+}
