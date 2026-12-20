@@ -3,12 +3,7 @@
     "license_allowlist": [
       "MIT"
     ],
-    "note": "Only mirror files covered by an explicit allowlisted repository license. Individual upstream catalog providers have separate terms; HTTP reachability is not proof of content rights or playback."
+    "note": "Automatic third-party catalog imports are disabled. New 4K sources require independent authorization and actual stream-resolution verification."
   },
-  "sources": [
-    {
-      "repo": "cluntop/tvbox",
-      "path": "box.json"
-    }
-  ]
+  "sources": []
 }
