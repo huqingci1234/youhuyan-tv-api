@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "尤湖沿 4K 精选影视接口",
+  "description": "仅收录实际播放流验证达到目标分辨率的来源；不自动抓取第三方配置。",
+  "criteria": {
+    "accepted_resolutions": [
+      "3840x2160",
+      "3840x1610"
+    ],
+    "require_search_detail_playback_test": true,
+    "require_actual_stream_probe": true,
+    "reject_if_only_http_json_or_name_claim": true,
+    "excluded": [
+      "网盘绑定",
+      "Cookie依赖",
+      "直播",
+      "音乐",
+      "听书",
+      "体育"
+    ]
+  },
+  "sources": []
+}
