@@ -53,13 +53,25 @@ def extract(obj):
                 break
     return result
 def dedupe_key(x):
-    return (str(x.get("key","")).strip().lower(), str(x.get("api","")).strip().lower(), str(x.get("url","")).strip().lower(), str(x.get("name","")).strip().lower())
+    api=str(x.get("api","")).strip().lower()
+    if api: return ("api",api)
+    return (str(x.get("key","")).strip().lower(), str(x.get("url","")).strip().lower(), str(x.get("name","")).strip().lower())
 def probe(url):
     try:
-        req=Request(url,headers={"User-Agent":HEADERS["User-Agent"],"Range":"bytes=0-0"})
-        with urlopen(req,timeout=10) as r: return (200 <= r.status < 500, r.status)
-    except HTTPError as e: return (e.code < 500, e.code)
-    except Exception: return (False, 0)
+        test_url=url + ("&" if "?" in url else "?") + "ac=list"
+        req=Request(test_url,headers={"User-Agent":HEADERS["User-Agent"]})
+        with urlopen(req,timeout=12) as r:
+            body=r.read(12000).decode("utf-8","replace")
+            if not (200 <= r.status < 400): return (False,r.status)
+            try:
+                payload=json.loads(body)
+                if isinstance(payload,dict) and any(k in payload for k in ("list","data","code","msg","success")): return (True,r.status)
+                if isinstance(payload,list): return (True,r.status)
+                return (False,r.status)
+            except Exception:
+                return (False,r.status)
+    except HTTPError as e: return (False,e.code)
+    except Exception: return (False,0)
 def main():
     source_cfg=json.loads((ROOT/"sources/auto-sources.json").read_text())
     # Discover recently pushed public TVBox repositories; license checks still apply below.
@@ -106,6 +118,7 @@ def main():
             count=0
             for group,items in extracted.items():
                 for entry in items:
+                    if re.search(r"成人|色情|porn|18\\+|sex|女优|肉视频|乱伦",str(entry.get("name",""))+" "+str(entry.get("key",""))+" "+str(entry.get("api","")),re.I): continue
                     clean=walk_config(entry)
                     api=clean.get("api") or clean.get("url")
                     if group=="sites" and not safe_url(api): continue
