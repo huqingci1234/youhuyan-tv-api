@@ -1,12 +1,33 @@
 {
   "policy": {
-    "license_allowlist": ["MIT"],
-    "note": "Keep refreshing explicitly approved sources. Do not discover/import arbitrary repositories. Existing entries are never removed automatically; HTTP checks are status signals, not proof of playback."
+    "mode": "vod_only",
+    "note": "Fetch public TVBox JSON configurations from explicitly listed repositories. Import only direct VOD API site entries (type 0/1). Never import live, parses, rules, spiders, scripts, cookies, or cloud-drive entries. Existing catalog entries are never removed automatically."
   },
   "sources": [
     {
-      "repo": "cluntop/tvbox",
-      "path": "box.json"
+      "id": "niubihu",
+      "name": "牛虎 TVBox",
+      "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json"
+    },
+    {
+      "id": "tvboxorg",
+      "name": "TVboxorg 接口汇总",
+      "url": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json"
+    },
+    {
+      "id": "tvboxagg",
+      "name": "TVBox 每日点播聚合",
+      "url": "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3/%E7%82%B9%E6%92%AD%E5%90%88%E9%9B%86.json"
+    },
+    {
+      "id": "fswws",
+      "name": "fswws TVBox 自动更新",
+      "url": "https://raw.githubusercontent.com/fswws/tvbox-source/main/tvbox.json"
+    },
+    {
+      "id": "tianxie",
+      "name": "天蝎 TVBox 点播配置",
+      "url": "https://raw.githubusercontent.com/tianxieXZ/tvbox-config/main/tvbox-lite.json"
     }
   ]
 }
