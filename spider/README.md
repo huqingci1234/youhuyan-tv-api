@@ -1,6 +1,6 @@
 # 尤湖沿专用 Spider / JAR
 
-本目录是专用采集引擎的独立开发区。现有 `tvbox.json`、`4k.json` 和自动刷新流程不因本目录开发而改变。当前已加入第一版通用 CMS Java Spider 源码与 GitHub Actions JAR 构建流程；构建和设备测试通过后才会生成正式 JAR。
+本目录是专用采集引擎的独立开发区。现有 `tvbox.json`、`4k.json` 和自动刷新流程不因本目录开发而改变。当前已加入第一版通用 CMS Java Spider 源码与 GitHub Actions JAR 构建流程。首个 JAR 已成功编译并通过 DEX/JAR 基础检查；播放器真机兼容尚未完成，因此暂不把任何播放器标记为已验证。
 
 ## 目标
 
