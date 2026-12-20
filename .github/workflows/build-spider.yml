@@ -1,0 +1,75 @@
+name: Build Youhuyan Spider JAR
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "spider/**"
+      - ".github/workflows/build-spider.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youhuyan-spider-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout this project
+        uses: actions/checkout@v4
+        with:
+          path: project
+          fetch-depth: 0
+
+      - name: Checkout CatVod Spider build SDK
+        uses: actions/checkout@v4
+        with:
+          repository: FongMi/CatVodSpider
+          ref: b0adf4be3324672cf752e05f2c1ed6a70c514254
+          path: catvod-sdk
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Install Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Inject our independent spider class
+        run: |
+          mkdir -p catvod-sdk/app/src/main/java/com/github/catvod/spider
+          cp project/spider/src/main/java/com/github/catvod/spider/Youhuyan.java catvod-sdk/app/src/main/java/com/github/catvod/spider/Youhuyan.java
+
+      - name: Build and verify JAR
+        working-directory: catvod-sdk
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon spiderJar
+          test -s jar/custom_spider.jar
+          jar tf jar/custom_spider.jar | grep -q 'com/github/catvod/spider/Youhuyan.class'
+          sha256sum jar/custom_spider.jar
+
+      - name: Publish JAR and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p project/jar
+          cp catvod-sdk/jar/custom_spider.jar project/jar/youhuyan-spider.jar
+          sha256sum project/jar/youhuyan-spider.jar | awk '{print $1}' > project/jar/youhuyan-spider.jar.sha256
+          cd project
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jar/youhuyan-spider.jar jar/youhuyan-spider.jar.sha256
+          if git diff --cached --quiet; then
+            echo "No JAR changes to publish"
+          else
+            git commit -m "build(spider): publish Youhuyan Spider JAR"
+            git push
+          fi
