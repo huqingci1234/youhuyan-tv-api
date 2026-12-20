@@ -1,0 +1,23 @@
+name: Check Youhuyan QuickJS Spider
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "spider/js/**"
+      - ".github/workflows/check-spider-js.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check JavaScript module syntax
+        run: node --input-type=module --check < spider/js/youhuyan.js
