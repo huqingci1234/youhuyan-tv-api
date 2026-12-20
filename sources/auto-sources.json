@@ -1,7 +1,7 @@
 {
   "policy": {
     "mode": "vod_only",
-    "note": "Fetch public TVBox JSON configurations from explicitly listed repositories. Import only direct VOD API site entries (type 0/1). Never import live, parses, rules, spiders, scripts, cookies, or cloud-drive entries. Existing catalog entries are never removed automatically."
+    "note": "Fetch public TVBox JSON configurations from explicitly listed repositories. Import only direct VOD API site entries (type 0/1). Never import live, parses, rules, spiders, scripts, cookies, or cloud-drive entries. Existing catalog entries are never removed automatically. A public 4K-labeled config is also scanned, but only direct type 0/1 API entries are merged into the same tvbox.json; entries are labeled 4K candidates, not verified true-4K streams. Adult and gambling terms are filtered from source metadata."
   },
   "sources": [
     {
@@ -28,6 +28,11 @@
       "id": "tianxie",
       "name": "天蝎 TVBox 点播配置",
       "url": "https://raw.githubusercontent.com/tianxieXZ/tvbox-config/main/tvbox-lite.json"
+    },
+    {
+      "id": "4k_candidates",
+      "name": "4K 候选点播源（仅导入直接 API）",
+      "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/4k.json"
     }
   ]
 }
