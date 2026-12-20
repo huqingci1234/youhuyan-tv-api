@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "project": "尤湖沿专用Spider",
+  "strategy": "layered-adapters",
+  "baseline": {
+    "spiderApi": "CatVod Spider",
+    "java": 17,
+    "minAndroid": "7.0"
+  },
+  "targets": [
+    {
+      "player": "FongMi影视",
+      "jar": "planned",
+      "javascript": "planned",
+      "status": "待构建与实测"
+    },
+    {
+      "player": "影视仓",
+      "jar": "unverified",
+      "javascript": "unverified",
+      "status": "待确认具体版本并实测"
+    },
+    {
+      "player": "TVBox各分支",
+      "jar": "unverified",
+      "javascript": "varies-by-fork",
+      "status": "分支差异较大，逐个适配"
+    },
+    {
+      "player": "EasyBox",
+      "jar": "unverified",
+      "javascript": "unverified",
+      "status": "待确认具体版本并实测"
+    },
+    {
+      "player": "OK影视",
+      "jar": "unverified",
+      "javascript": "unverified",
+      "status": "待确认具体版本并实测"
+    }
+  ],
+  "rules": {
+    "universalJarClaim": false,
+    "requireDevicePlaybackTest": true,
+    "preferJsonFallback": true
+  }
+}
