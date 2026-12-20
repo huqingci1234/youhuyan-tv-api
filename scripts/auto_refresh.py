@@ -129,15 +129,16 @@ def main():
             result.update({"state": "error", "error": str(exc)[:200]})
         report["sources"].append(result)
 
-    # Preserve all existing config sections; only append eligible VOD sites.
+    # Keep this subscription VOD-only: do not publish live-TV entries.
+    base.pop("lives", None)
     base["sites"] = merged
     base_path.write_text(json.dumps(base, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     report["summary"] = {
         "vod_sites_total": len(merged),
         "vod_sites_added_this_run": sum(x.get("added_vod_sites", 0) for x in report["sources"]),
         "automatic_removal": False,
-        "other_sections_changed": False,
-        "note": "Only direct VOD API sites (type 0/1) are imported. No live, spider/JAR, parser, or cloud-drive entries are imported. Existing entries are retained."
+        "live_section_removed": True,
+        "note": "Only direct VOD API sites (type 0/1) are imported. Live-TV entries are omitted; spider/JAR, parser, and cloud-drive entries are never imported. Existing VOD entries are retained."
     }
     status_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report["summary"], ensure_ascii=False))
