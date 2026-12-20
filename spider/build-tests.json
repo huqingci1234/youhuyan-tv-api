@@ -1,0 +1,14 @@
+{
+  "name": "尤湖沿专用 Spider 基础测试",
+  "checks": [
+    {"id":"jar-class","description":"JAR 中包含 com.github.catvod.spider.Youhuyan","required":true},
+    {"id":"cms-home","description":"公开 CMS 分类读取","required":true},
+    {"id":"cms-search","description":"搜索结果及分页","required":true},
+    {"id":"cms-detail","description":"详情与线路/选集结构","required":true},
+    {"id":"direct-play","description":"m3u8/mp4/mpd 等直链返回 parse=0","required":true},
+    {"id":"sniff-fallback","description":"网页地址不冒充直链","required":true},
+    {"id":"player-matrix","description":"各目标播放器真机加载与播放测试","required":true}
+  ],
+  "status": "source-scaffold-only",
+  "note": "构建成功不代表所有播放器兼容；必须完成设备端实测后才能标记支持。"
+}
