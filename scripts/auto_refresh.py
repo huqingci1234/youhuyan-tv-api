@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """License-aware TVBox JSON refresh. Runs in GitHub Actions; never treats HTTP reachability as playback proof."""
 import json, os, re, time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import URLError, HTTPError
@@ -63,6 +64,27 @@ def probe(url):
     except Exception: return (False, 0)
 def main():
     source_cfg=json.loads((ROOT/"sources/auto-sources.json").read_text())
+    # Discover recently pushed public TVBox repositories; license checks still apply below.
+    since=(datetime.now(timezone.utc)-timedelta(days=14)).date().isoformat()
+    known={(x["repo"],x["path"]) for x in source_cfg["sources"]}
+    try:
+        found=json.loads(get(f"{API}/search/repositories?q=tvbox+in:name+fork:false+pushed:>={since}&sort=updated&order=desc&per_page=20"))
+        names={"tvbox.json","api.json","box.json","sites.json","config.json","4kapi.json","tvbox_config.json"}
+        for repo_item in found.get("items",[])[:12]:
+            full=repo_item.get("full_name","")
+            if not full or full=="huqingci1234/youhuyan-tv-api": continue
+            branch=repo_item.get("default_branch","main")
+            try:
+                tree=json.loads(get(f"{API}/repos/{full}/git/trees/{branch}?recursive=1"))
+                paths=[x.get("path","") for x in tree.get("tree",[]) if x.get("type")=="blob" and x.get("path","").split("/")[-1].lower() in names and not any(bad in x.get("path","").lower() for bad in ("adult","18+","porn","色情","福利"))]
+                for path in paths[:3]:
+                    if (full,path) not in known:
+                        source_cfg["sources"].append({"repo":full,"path":path,"discovered":"recent GitHub repository search"})
+                        known.add((full,path))
+            except Exception:
+                continue
+    except Exception as e:
+        print("recent repository discovery skipped:",str(e)[:160])
     base=json.loads((ROOT/"tvbox.json").read_text())
     status_path=ROOT/"sources/refresh-status.json"
     old=json.loads(status_path.read_text()) if status_path.exists() else {"checks":{}}
