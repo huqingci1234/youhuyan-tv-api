@@ -1,59 +1,94 @@
-name: 自动刷新影视接口
+name: 自动刷新与发布影视接口
+
 on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - "sources/auto-sources.json"
       - "scripts/auto_refresh.py"
       - ".github/workflows/auto-refresh.yml"
+
 permissions:
   contents: write
-  actions: read
   pages: write
   id-token: write
+
+# 自动采集、提交和 Pages 发布统一串行，避免两个工作流互相抢占。
 concurrency:
-  group: auto-refresh-main
+  group: youhuyan-tv-api-main
   cancel-in-progress: false
+
 jobs:
-  refresh:
+  refresh-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: 检出仓库
+      - name: 检出完整仓库历史
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
       - name: 设置 Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 执行来源更新、格式检查和失效检测
-        env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+
+      - name: 执行来源更新、格式检查和健康检测
         run: |
           python scripts/auto_refresh.py
           python -m json.tool tvbox.json > /dev/null
           python -m json.tool sources/refresh-status.json > /dev/null
-      - name: 提交自动更新
+          echo "JSON 格式检查通过"
+
+      - name: 安全提交自动更新
+        shell: bash
         run: |
-          if [[ -n "$(git status --porcelain)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add tvbox.json sources/refresh-status.json
-            git commit -m "chore: 自动刷新接口与状态"
-            git pull --rebase origin main
-            git push
-          else
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain)" ]]; then
             echo "没有检测到内容变化"
+            exit 0
           fi
-      - name: 配置 Pages
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tvbox.json sources/refresh-status.json
+          if git diff --cached --quiet; then
+            echo "目标文件没有变化，无需提交"
+            exit 0
+          fi
+          git commit -m "chore: 自动刷新接口与状态"
+
+          # 若刷新期间 main 有新提交，先同步再推送；最多重试三次。
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              echo "自动更新已成功推送"
+              exit 0
+            fi
+            echo "推送未成功，第 ${attempt} 次尝试"
+            sleep $((attempt * 3))
+          done
+
+          echo "::error::自动更新提交三次推送均失败"
+          exit 1
+
+      - name: 配置 GitHub Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
+
       - name: 上传站点文件
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
+
       - name: 发布状态页和接口
         id: deployment
         uses: actions/deploy-pages@v4
