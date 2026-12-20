@@ -1,72 +1,14 @@
 {
   "policy": {
     "license_allowlist": [
-      "MIT",
-      "Apache-2.0",
-      "BSD-2-Clause",
-      "BSD-3-Clause",
-      "ISC",
-      "Unlicense",
-      "CC0-1.0"
+      "MIT"
     ],
-    "note": "Only source repositories whose GitHub license metadata is on this allowlist are eligible for mirroring. No credentials, adult categories, localhost/private-network endpoints, or unlicensed content."
+    "note": "Only mirror files covered by an explicit allowlisted repository license. Individual upstream catalog providers have separate terms; HTTP reachability is not proof of content rights or playback."
   },
   "sources": [
     {
-      "repo": "Inliang/tvbox",
-      "path": "docs/data/configs.json"
-    },
-    {
-      "repo": "Inliang/tvbox",
-      "path": "docs/data/sites.json"
-    },
-    {
-      "repo": "Inliang/tvbox",
-      "path": "scripts/candidates.json"
-    },
-    {
-      "repo": "niubihu1/tvbox",
-      "path": "tv8.json"
-    },
-    {
       "repo": "cluntop/tvbox",
       "path": "box.json"
-    },
-    {
-      "repo": "cluntop/tvbox",
-      "path": "fun.json"
-    },
-    {
-      "repo": "cluntop/tvbox",
-      "path": "jsm.json"
-    },
-    {
-      "repo": "cluntop/tvbox",
-      "path": "test.json"
-    },
-    {
-      "repo": "yhqmlt765/yhqmlt765.github.io",
-      "path": "api.json"
-    },
-    {
-      "repo": "yhqmlt765/yhqmlt765.github.io",
-      "path": "dj.json"
-    },
-    {
-      "repo": "yhqmlt765/yhqmlt765.github.io",
-      "path": "vip.json"
-    },
-    {
-      "repo": "yhqmlt765/yhqmlt765.github.io",
-      "path": "4kapi.json"
-    },
-    {
-      "repo": "hebijunge/tvbox-config",
-      "path": "raw/vod/tvbox~53fc23.json"
-    },
-    {
-      "repo": "hebijunge/tvbox-config",
-      "path": "raw/vod/tvbox~fafc72.json"
     }
   ]
 }
