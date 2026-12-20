@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "project": "尤湖沿专用站点目录",
+  "naming": {
+    "template": "{icon}┆{shortName}┆{category}",
+    "examples": [
+      "🎬┆星河┆综合影视",
+      "👽┆超清┆4K专区",
+      "📺┆短剧┆短剧动漫"
+    ],
+    "note": "仅作命名格式示例，不代表已接入真实站点。"
+  },
+  "categories": [
+    {
+      "id": "general",
+      "name": "综合影视",
+      "vodOnly": true
+    },
+    {
+      "id": "uhd",
+      "name": "4K专区",
+      "vodOnly": true,
+      "requiresVerifiedResolution": true
+    },
+    {
+      "id": "short",
+      "name": "短剧动漫",
+      "vodOnly": true
+    },
+    {
+      "id": "documentary",
+      "name": "纪录片",
+      "vodOnly": true
+    },
+    {
+      "id": "overseas",
+      "name": "海外影视",
+      "vodOnly": true
+    }
+  ],
+  "policy": {
+    "allowLive": false,
+    "allowCloudDrive": false,
+    "allowMusic": false,
+    "allowAudiobook": false,
+    "allowSports": false,
+    "blockAdult": true,
+    "blockGambling": true,
+    "requirePublicAuthorizedApi": true
+  },
+  "entries": [],
+  "entrySchema": {
+    "id": "stable-key",
+    "shortName": "short display name",
+    "icon": "emoji",
+    "category": "one category id",
+    "adapter": "java|quickjs|cms",
+    "api": "public API URL",
+    "enabled": false,
+    "verification": "unverified|metadata-checked|playback-tested",
+    "resolution": "unknown|1080p|2160p"
+  }
+}
