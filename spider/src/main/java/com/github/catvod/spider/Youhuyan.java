@@ -43,7 +43,7 @@ public class Youhuyan extends Spider {
     public String homeContent(boolean filter) {
         try {
             JsonObject root = request("ac=list");
-            JsonArray rows = array(root, "class");
+            JsonArray rows = array(payload(root), "class");
             List<Class> classes = new ArrayList<>();
             for (JsonElement item : rows) {
                 JsonObject row = object(item);
@@ -91,7 +91,7 @@ public class Youhuyan extends Spider {
         try {
             if (ids == null || ids.isEmpty()) return Response.create().vods(new ArrayList<>()).msg("缺少影片 ID").string();
             JsonObject root = request("ac=detail&ids=" + enc(ids.get(0)));
-            JsonArray rows = array(root, "list");
+            JsonArray rows = array(payload(root), "list");
             List<Vod> result = new ArrayList<>();
             for (JsonElement item : rows) {
                 JsonObject v = object(item);
@@ -124,14 +124,15 @@ public class Youhuyan extends Spider {
     }
 
     private String videoPage(JsonObject root, int page) {
-        JsonArray rows = array(root, "list");
+        JsonArray rows = array(payload(root), "list");
         List<Vod> videos = new ArrayList<>();
         for (JsonElement item : rows) {
             JsonObject v = object(item);
             String name = value(v, "vod_name", "");
             if (!name.isEmpty() && allowed(name)) videos.add(toVod(v, false));
         }
-        int pageCount = integer(root, "pagecount", page);
+        JsonObject data = payload(root);
+        int pageCount = integer(data, "pagecount", integer(root, "pagecount", page));
         return Response.create().vods(videos).put("page", page).put("pagecount", Math.max(page, pageCount)).string();
     }
 
@@ -162,6 +163,10 @@ public class Youhuyan extends Spider {
         return true;
     }
 
+    private static JsonObject payload(JsonObject root) {
+        JsonElement data = root == null ? null : root.get("data");
+        return data != null && data.isJsonObject() ? data.getAsJsonObject() : (root == null ? new JsonObject() : root);
+    }
     private static JsonArray array(JsonObject o, String key) {
         JsonElement e = o == null ? null : o.get(key);
         return e != null && e.isJsonArray() ? e.getAsJsonArray() : new JsonArray();
