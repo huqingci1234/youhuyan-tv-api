@@ -6,6 +6,13 @@
 - 旧版兼容配置（保留原内容）：`https://huqingci1234.github.io/youhuyan-tv-api/tvbox.json`
 - 原始 4K 文件：`https://raw.githubusercontent.com/huqingci1234/youhuyan-tv-api/main/4k.json`
 
+## 统一测试主接口（摸鱼儿 + 原有资源）
+
+- 统一配置：`https://huqingci1234.github.io/youhuyan-tv-api/youhuyan.json`
+- Raw 地址：`https://raw.githubusercontent.com/huqingci1234/youhuyan-tv-api/main/youhuyan.json`
+
+该配置将摸鱼儿 101 个站点按原名称、分类顺序放在前面，并保留原 `tvbox.json` 的 163 个站点，合计 264 项。为避免破坏旧入口，原 `tvbox.json` 未覆盖。此统一测试配置引用摸鱼儿公开配置所指定的上游 Spider JAR，以加载其 `csp_*` 专用类；第三方 JAR 与各站点可用性仍需在目标播放器实测，不能视为尤湖沿已完成逐类重写。若上游 JAR 无法访问或与播放器版本不兼容，应回退原 `tvbox.json`。
+
 ## 摸鱼儿完整上游镜像
 
 - 完整原始配置（101 个站点，保留原始分类、排序、ext、直播与播放器参数）：`https://huqingci1234.github.io/youhuyan-tv-api/moyu.json`
