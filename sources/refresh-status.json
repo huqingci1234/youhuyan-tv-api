@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:35:42Z",
+  "updated_at": "2026-12-21T03:52:23Z",
   "mode": "vod_only",
   "sources": [
     {
@@ -29,9 +29,9 @@
       "name": "TVBox 每日点播聚合",
       "url": "https://raw.githubusercontent.com/thevip001/tvbox-agg/main/%E8%81%9A%E5%90%88%E6%8E%A5%E5%8F%A3/%E7%82%B9%E6%92%AD%E5%90%88%E9%9B%86.json",
       "state": "refreshed",
-      "upstream_sites": 1830,
-      "added_vod_sites": 0,
-      "skipped_spider_or_other_types": 1767,
+      "upstream_sites": 1623,
+      "added_vod_sites": 10,
+      "skipped_spider_or_other_types": 1557,
       "skipped_live_cloud_music_or_excluded": 6,
       "skipped_invalid_api": 0
     },
@@ -70,8 +70,8 @@
     }
   ],
   "summary": {
-    "vod_sites_total": 153,
-    "vod_sites_added_this_run": 0,
+    "vod_sites_total": 163,
+    "vod_sites_added_this_run": 10,
     "automatic_removal": false,
     "live_section_removed": true,
     "note": "Only direct VOD API sites (type 0/1) are imported. Live-TV entries are omitted; spider/JAR, parser, and cloud-drive entries are never imported. Existing VOD entries are retained."
