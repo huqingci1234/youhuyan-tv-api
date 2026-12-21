@@ -6,6 +6,14 @@
 - 旧版兼容配置（保留原内容）：`https://huqingci1234.github.io/youhuyan-tv-api/tvbox.json`
 - 原始 4K 文件：`https://raw.githubusercontent.com/huqingci1234/youhuyan-tv-api/main/4k.json`
 
+## 摸鱼儿完整上游镜像
+
+- 完整原始配置（101 个站点，保留原始分类、排序、ext、直播与播放器参数）：`https://huqingci1234.github.io/youhuyan-tv-api/moyu.json`
+- GitHub 原始文件：`https://raw.githubusercontent.com/huqingci1234/youhuyan-tv-api/main/moyu.json`
+- 来源与数量清单：`sources/moyu-manifest.json`
+
+该文件是摸鱼儿公开配置的原样镜像，独立于现有 `tvbox.json`，不会覆盖旧入口。原配置引用上游 Spider JAR 及其专有 `csp_*` 类；镜像完成不等于这些类已移植进尤湖沿自研 JAR，后续需逐类适配并做播放器测试。
+
 ## 4K 收录标准
 
 只接受实际播放流达到以下分辨率的来源：3840×2160（4K UHD）或 3840×1610（宽银幕 4K）。必须经过搜索、详情、播放和实际视频流分辨率检查。仅能打开 JSON、HTTP 返回 200、名称含“4K”均不算通过。
