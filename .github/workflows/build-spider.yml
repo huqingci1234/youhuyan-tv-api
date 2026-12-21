@@ -51,7 +51,7 @@ jobs:
       - name: Inject our independent spider class
         run: |
           mkdir -p catvod-sdk/app/src/main/java/com/github/catvod/spider
-          cp project/spider/src/main/java/com/github/catvod/spider/Youhuyan.java catvod-sdk/app/src/main/java/com/github/catvod/spider/Youhuyan.java
+          cp project/spider/src/main/java/com/github/catvod/spider/*.java catvod-sdk/app/src/main/java/com/github/catvod/spider/
           rm -f catvod-sdk/app/src/main/java/com/github/catvod/spider/Demo.java catvod-sdk/app/src/main/java/com/github/catvod/spider/DemoData.java
           sed -i 's/compileSdk = "37"/compileSdk = "36"/; s/targetSdk = "37"/targetSdk = "36"/' catvod-sdk/gradle/libs.versions.toml
           python3 - <<'PY'
@@ -89,5 +89,7 @@ jobs:
             echo "No JAR changes to publish"
           else
             git commit -m "build(spider): publish Youhuyan Spider JAR"
-            git push
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
