@@ -2872,6 +2872,51 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1
+    },
+    {
+      "key": "xiaoya",
+      "name": "🔥小雅┃免扫4K",
+      "type": 3,
+      "api": "csp_AListSh",
+      "jar": "http://115.190.114.240:5678/tvbox/libs/xiaoya_proxy.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": [
+        {
+          "name": "小雅网盘",
+          "server": "http://115.190.114.240:5678/",
+          "startPage": "/",
+          "search": true,
+          "noPoster": true
+        },
+        {
+          "name": "每日更新",
+          "server": "http://115.190.114.240:5678/",
+          "startPage": "/每日更新"
+        }
+      ]
+    },
+    {
+      "key": "Woshinidie",
+      "name": "🌾橘汁秒播4K",
+      "type": 3,
+      "jar": "https://raw.gitcode.com/u013624795/jk/blobs/247b5e9aaca0a8976baf3063aaa2cb236ff6cc92/Juzhi_spider.jar",
+      "api": "csp_Woshinidie",
+      "searchable": 1,
+      "filterable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": {
+        "host": "",
+        "version": "3.0.2.1",
+        "abid": "8192",
+        "pkg": "com.lxf.snzlcgtzxyx",
+        "keys": "DGVQRUX5R1LWWDLHTGJSUKG1DJRVPQ==,OC1A06E197EF10CF3F6058CA7A803B5E",
+        "site": "https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt",
+        "pub": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB"
+      }
     }
   ],
   "parses": [
