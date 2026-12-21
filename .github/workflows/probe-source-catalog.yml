@@ -1,0 +1,47 @@
+name: Probe TVBox and Moyu source catalogs
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/probe-source-catalog.yml"
+      - "collector/**"
+      - "tvbox.json"
+      - "moyu.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: source-catalog-probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Probe existing TVBox sources
+        run: |
+          python collector/cms_probe.py --input tvbox.json --output reports/tvbox-probe.json --workers 5
+
+      - name: Probe Moyu sources
+        run: |
+          python collector/cms_probe.py --input moyu.json --output reports/moyu-probe.json --workers 5
+
+      - name: Upload reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: youhuyan-source-probe-reports
+          path: reports/*.json
+          if-no-files-found: error
+          retention-days: 14
