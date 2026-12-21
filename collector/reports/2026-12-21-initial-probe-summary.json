@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-21",
+  "workflow_run": 50724962297,
+  "workflow_url": "https://github.com/huqingci1234/youhuyan-tv-api/actions/runs/50724962297",
+  "artifact_id": 17405921904,
+  "tvbox": {
+    "total": 163,
+    "by_type": {
+      "0": {
+        "total": 13,
+        "not_cms_json": 13
+      },
+      "1": {
+        "total": 127,
+        "cms_candidate": 105,
+        "error": 12,
+        "not_cms_json": 9,
+        "unknown_json": 1
+      },
+      "3": {
+        "total": 23,
+        "unknown_json": 12,
+        "not_cms_json": 11
+      }
+    },
+    "cms_candidate_definition": "ac=list 返回有效 JSON，且顶层或 data 中检测到 class 或 list；仅为协议候选，不代表搜索、详情和播放已通过。"
+  },
+  "moyu": {
+    "total": 101,
+    "skipped": 101,
+    "reason": "全部为 type:3 专用 Spider 类名（api 字段为 csp_*），不是可直接探测的 HTTP CMS API；需要按公开站点协议逐个独立适配。"
+  },
+  "next_steps": [
+    "对 105 个 CMS 候选执行分类、分页、搜索、详情和播放字段的端到端测试。",
+    "先从原 tvbox.json 的 type:1 标准 CMS 来源中建立可用迁移批次，不修改原 tvbox.json。",
+    "摸鱼儿来源先筛选 ext 中公开站点 URL 的独立网页/API协议；不解密 opaque ext，不复制上游私有 JAR。"
+  ]
+}
