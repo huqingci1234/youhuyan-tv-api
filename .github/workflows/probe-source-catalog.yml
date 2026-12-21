@@ -2,13 +2,6 @@ name: Probe TVBox and Moyu source catalogs
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/probe-source-catalog.yml"
-      - "collector/**"
-      - "tvbox.json"
-      - "moyu.json"
 
 permissions:
   contents: read
