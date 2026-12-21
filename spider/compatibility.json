@@ -48,7 +48,7 @@
     "version": "0.1.0",
     "status": "compiled",
     "artifact": "https://huqingci1234.github.io/youhuyan-tv-api/jar/youhuyan-spider.jar",
-    "sha256": "3e406dde569a0fd7473844f81236652f1d634bb9194d665c44588d0f40bb6949",
+    "sha256": "29649eba183a9656dfeab152f831cc20da353400dde30433d0b35fe7a0cbbc7e",
     "deviceTests": "pending",
     "javascriptAdapter": {
       "path": "spider/js/youhuyan.js",
