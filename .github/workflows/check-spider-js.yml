@@ -1,4 +1,4 @@
-name: Check Youhuyan QuickJS Spider
+name: Check Youhuyan QuickJS Spiders
 
 on:
   workflow_dispatch:
@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - "spider/js/**"
+      - "spider/v2/js/**"
       - ".github/workflows/check-spider-js.yml"
 
 permissions:
@@ -20,4 +21,6 @@ jobs:
         with:
           node-version: "22"
       - name: Check JavaScript module syntax
-        run: node --input-type=module --check < spider/js/youhuyan.js
+        run: |
+          node --input-type=module --check < spider/js/youhuyan.js
+          node --input-type=module --check < spider/v2/js/youhuyan-v2.js
