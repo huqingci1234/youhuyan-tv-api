@@ -1,0 +1,1439 @@
+{
+  "schemaVersion": 1,
+  "project": "尤湖沿 · 摸鱼儿风格接口适配目录",
+  "sourceConfig": "../moyu.json",
+  "sourceUrl": "https://6800.kstore.vip/fish.json",
+  "generatedAt": "2026-12-21",
+  "layout": {
+    "nameSeparator": "┆",
+    "categoryFrom": "原站点 name 最后一个 ┆ 后缀",
+    "preserveSourceOrder": true,
+    "preserveOriginalDisplayName": true
+  },
+  "totals": {
+    "sites": 101,
+    "categories": 28,
+    "adapted": 0,
+    "enabled": 0,
+    "pending": 101
+  },
+  "categoryOrder": [
+    "精选",
+    "预告",
+    "中心",
+    "浏览",
+    "共影",
+    "琉璃",
+    "盘搜",
+    "短剧",
+    "4K",
+    "影视",
+    "APP",
+    "云视",
+    "聚合",
+    "动漫",
+    "磁力",
+    "搜索",
+    "音乐",
+    "少儿",
+    "教育",
+    "课堂",
+    "合集",
+    "歌曲",
+    "体育",
+    "有声",
+    "市场",
+    "接收",
+    "媒体库",
+    "壁纸库"
+  ],
+  "categories": [
+    {
+      "name": "精选",
+      "count": 1,
+      "sites": [
+        {
+          "index": 0,
+          "key": "Douban",
+          "name": "🌕️┆片单┆精选",
+          "originalApi": "csp_PianDan",
+          "extKind": "object",
+          "sourceApiClass": "PianDan",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "预告",
+      "count": 1,
+      "sites": [
+        {
+          "index": 1,
+          "key": "YGP",
+          "name": "🔔┆新片┆预告",
+          "originalApi": "csp_YGP",
+          "extKind": "none",
+          "sourceApiClass": "YGP",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "中心",
+      "count": 1,
+      "sites": [
+        {
+          "index": 2,
+          "key": "FishConfig",
+          "name": "🍼┆设置┆中心",
+          "originalApi": "csp_FishConfig",
+          "extKind": "none",
+          "sourceApiClass": "FishConfig",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "浏览",
+      "count": 1,
+      "sites": [
+        {
+          "index": 3,
+          "key": "Local",
+          "name": "📁┆文件┆浏览",
+          "originalApi": "csp_Local",
+          "extKind": "url-or-text",
+          "sourceApiClass": "Local",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "共影",
+      "count": 1,
+      "sites": [
+        {
+          "index": 4,
+          "key": "ALLLive",
+          "name": "🌟┆星河┆共影",
+          "originalApi": "csp_ALLLive",
+          "extKind": "none",
+          "sourceApiClass": "ALLLive",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "琉璃",
+      "count": 1,
+      "sites": [
+        {
+          "index": 5,
+          "key": "bili",
+          "name": "🎨┆笔触┆琉璃",
+          "originalApi": "csp_Bili",
+          "extKind": "object",
+          "sourceApiClass": "Bili",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "盘搜",
+      "count": 1,
+      "sites": [
+        {
+          "index": 6,
+          "key": "FishPs",
+          "name": "🐟┆鱼鱼┆盘搜",
+          "originalApi": "csp_FishPs",
+          "extKind": "none",
+          "sourceApiClass": "FishPs",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "短剧",
+      "count": 1,
+      "sites": [
+        {
+          "index": 7,
+          "key": "HonHon",
+          "name": "🍅┆红红┆短剧",
+          "originalApi": "csp_HonHon",
+          "extKind": "object",
+          "sourceApiClass": "HonHon",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "4K",
+      "count": 37,
+      "sites": [
+        {
+          "index": 8,
+          "key": "Wogg",
+          "name": "👽️┆玩偶┆4K",
+          "originalApi": "csp_Wogg",
+          "extKind": "object",
+          "sourceApiClass": "Wogg",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 9,
+          "key": "FishMuou",
+          "name": "🪵┆木偶┆4K",
+          "originalApi": "csp_FishCloud",
+          "extKind": "object",
+          "sourceApiClass": "FishCloud",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 10,
+          "key": "泡沫",
+          "name": "🫧┆泡沫┆4K",
+          "originalApi": "csp_Pomo",
+          "extKind": "object",
+          "sourceApiClass": "Pomo",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 11,
+          "key": "bl",
+          "name": "🤪┆摆烂┆4K",
+          "originalApi": "csp_App88",
+          "extKind": "opaque-string",
+          "sourceApiClass": "App88",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 12,
+          "key": "jz",
+          "name": "🍵┆煮雪┆4K",
+          "originalApi": "csp_App88",
+          "extKind": "opaque-string",
+          "sourceApiClass": "App88",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 13,
+          "key": "hy",
+          "name": "🌼┆棠梨┆4K",
+          "originalApi": "csp_App88",
+          "extKind": "opaque-string",
+          "sourceApiClass": "App88",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 14,
+          "key": "KaiFan",
+          "name": "🍚┆开饭┆4K",
+          "originalApi": "csp_KaiFan",
+          "extKind": "opaque-string",
+          "sourceApiClass": "KaiFan",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 15,
+          "key": "huisong",
+          "name": "🌫┆灰松┆4K",
+          "originalApi": "csp_HuiSong",
+          "extKind": "none",
+          "sourceApiClass": "HuiSong",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 16,
+          "key": "XieHui",
+          "name": "🫖┆歇会┆4K",
+          "originalApi": "csp_XieHui",
+          "extKind": "opaque-string",
+          "sourceApiClass": "XieHui",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 17,
+          "key": "shangtou",
+          "name": "🫠┆上头┆4K",
+          "originalApi": "csp_ShangTou",
+          "extKind": "opaque-string",
+          "sourceApiClass": "ShangTou",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 18,
+          "key": "TangPing",
+          "name": "🛋️┆躺平┆4K",
+          "originalApi": "csp_TangPing",
+          "extKind": "opaque-string",
+          "sourceApiClass": "TangPing",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 19,
+          "key": "LaiChuang",
+          "name": "🛏️┆赖床┆4K",
+          "originalApi": "csp_LaiChuang",
+          "extKind": "opaque-string",
+          "sourceApiClass": "LaiChuang",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 20,
+          "key": "bandeng",
+          "name": "🪑┆板凳┆4K",
+          "originalApi": "csp_BanDeng",
+          "extKind": "opaque-string",
+          "sourceApiClass": "BanDeng",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 21,
+          "key": "xiaozuo",
+          "name": "🍃┆等风┆4K",
+          "originalApi": "csp_DengFeng",
+          "extKind": "opaque-string",
+          "sourceApiClass": "DengFeng",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 22,
+          "key": "KanJu",
+          "name": "🎬┆流映┆4K",
+          "originalApi": "csp_KanJu",
+          "extKind": "object",
+          "sourceApiClass": "KanJu",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 23,
+          "key": "夜猫",
+          "name": "🦉┆夜猫┆4K",
+          "originalApi": "csp_App88",
+          "extKind": "opaque-string",
+          "sourceApiClass": "App88",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 24,
+          "key": "拼图",
+          "name": "🧩┆拼图┆4K",
+          "originalApi": "csp_NiuLai",
+          "extKind": "opaque-string",
+          "sourceApiClass": "NiuLai",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 25,
+          "key": "嗑剧",
+          "name": "🍿┆嗑剧┆4K",
+          "originalApi": "csp_NiuLai",
+          "extKind": "opaque-string",
+          "sourceApiClass": "NiuLai",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 26,
+          "key": "凝光",
+          "name": "✨┆凝光┆4K",
+          "originalApi": "csp_NiuLai",
+          "extKind": "opaque-string",
+          "sourceApiClass": "NiuLai",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 27,
+          "key": "长泽",
+          "name": "🏞️┆长泽┆4K",
+          "originalApi": "csp_App88",
+          "extKind": "opaque-string",
+          "sourceApiClass": "App88",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 28,
+          "key": "云岫",
+          "name": "⛰️┆云岫┆4K",
+          "originalApi": "csp_NiuLai",
+          "extKind": "opaque-string",
+          "sourceApiClass": "NiuLai",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 41,
+          "key": "Libvio",
+          "name": "📺┆立播┆4K",
+          "originalApi": "csp_Libvio",
+          "extKind": "object",
+          "sourceApiClass": "Libvio",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 42,
+          "key": "KZN",
+          "name": "😋┆指南┆4K",
+          "originalApi": "csp_KZN",
+          "extKind": "none",
+          "sourceApiClass": "KZN",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 43,
+          "key": "SeedHub",
+          "name": "🌱┆Seed┆4K",
+          "originalApi": "csp_SeedHub",
+          "extKind": "object",
+          "sourceApiClass": "SeedHub",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 44,
+          "key": "PanWebShare123",
+          "name": "😎┆123┆4K",
+          "originalApi": "csp_PanWebShare123",
+          "extKind": "object",
+          "sourceApiClass": "PanWebShare123",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 45,
+          "key": "PanWebShareGuangYa",
+          "name": "😉┆光鸭┆4K",
+          "originalApi": "csp_PanWebShareGuangYa",
+          "extKind": "object",
+          "sourceApiClass": "PanWebShareGuangYa",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 46,
+          "key": "Yidong4K",
+          "name": "📶┆移动┆4K",
+          "originalApi": "csp_Yidong4K",
+          "extKind": "none",
+          "sourceApiClass": "Yidong4K",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 47,
+          "key": "WoNiu",
+          "name": "🐌┆蜗牛┆4K",
+          "originalApi": "csp_WoNiu",
+          "extKind": "object",
+          "sourceApiClass": "WoNiu",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 48,
+          "key": "Qiwei",
+          "name": "🌈┆七味┆4K",
+          "originalApi": "csp_Qiwei",
+          "extKind": "object",
+          "sourceApiClass": "Qiwei",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 49,
+          "key": "gying",
+          "name": "👀┆观影┆4K",
+          "originalApi": "csp_Gying",
+          "extKind": "object",
+          "sourceApiClass": "Gying",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 50,
+          "key": "FishDuoduo",
+          "name": "🍀┆多多┆4K",
+          "originalApi": "csp_FishCloud",
+          "extKind": "object",
+          "sourceApiClass": "FishCloud",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 51,
+          "key": "Fishhuajuan",
+          "name": "🌸┆花卷┆4K",
+          "originalApi": "csp_FishCloud",
+          "extKind": "object",
+          "sourceApiClass": "FishCloud",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 52,
+          "key": "FishHuban",
+          "name": "🐅┆虎斑┆4K",
+          "originalApi": "csp_FishCloud",
+          "extKind": "object",
+          "sourceApiClass": "FishCloud",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 53,
+          "key": "Fishshayang",
+          "name": "🤭┆傻样┆4K",
+          "originalApi": "csp_FishCloud",
+          "extKind": "object",
+          "sourceApiClass": "FishCloud",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 54,
+          "key": "Fishgege",
+          "name": "💫┆八零┆4K",
+          "originalApi": "csp_FishCloud",
+          "extKind": "object",
+          "sourceApiClass": "FishCloud",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 55,
+          "key": "ShuangXing",
+          "name": "🌟┆双星┆4K",
+          "originalApi": "csp_ShuangXing",
+          "extKind": "none",
+          "sourceApiClass": "ShuangXing",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 56,
+          "key": "DianYingYunJi",
+          "name": "☁️┆云集┆4K",
+          "originalApi": "csp_DianYingYunJi",
+          "extKind": "none",
+          "sourceApiClass": "DianYingYunJi",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "影视",
+      "count": 9,
+      "sites": [
+        {
+          "index": 29,
+          "key": "fishhxq",
+          "name": "💃┆韩圈┆影视",
+          "originalApi": "csp_FishHxq",
+          "extKind": "opaque-string",
+          "sourceApiClass": "FishHxq",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 30,
+          "key": "Kan360",
+          "name": "🫐┆三六┆影视",
+          "originalApi": "csp_Kan360",
+          "extKind": "object",
+          "sourceApiClass": "Kan360",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 58,
+          "key": "Wwys",
+          "name": "🍙┆糯米┆影视",
+          "originalApi": "csp_Wwys",
+          "extKind": "url-or-text",
+          "sourceApiClass": "Wwys",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 59,
+          "key": "CZ",
+          "name": "🏭┆厂长┆影视",
+          "originalApi": "csp_CZ",
+          "extKind": "object",
+          "sourceApiClass": "CZ",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 60,
+          "key": "wencai",
+          "name": "✏️┆文才┆影视",
+          "originalApi": "csp_WenCai",
+          "extKind": "url-or-text",
+          "sourceApiClass": "WenCai",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 61,
+          "key": "Guazi",
+          "name": "🍉┆瓜子┆影视",
+          "originalApi": "csp_Guazi",
+          "extKind": "object",
+          "sourceApiClass": "Guazi",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 62,
+          "key": "TvDy",
+          "name": "👼┆天堂┆影视",
+          "originalApi": "csp_TvDy",
+          "extKind": "none",
+          "sourceApiClass": "TvDy",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 63,
+          "key": "SaoHuo",
+          "name": "🌶️┆骚火┆影视",
+          "originalApi": "csp_SaoHuo",
+          "extKind": "url-or-text",
+          "sourceApiClass": "SaoHuo",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 64,
+          "key": "Duboku",
+          "name": "🎯┆独播┆影视",
+          "originalApi": "csp_Duboku",
+          "extKind": "none",
+          "sourceApiClass": "Duboku",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "APP",
+      "count": 10,
+      "sites": [
+        {
+          "index": 31,
+          "key": "huahuo",
+          "name": "🎆┆花火┆APP",
+          "originalApi": "csp_HuaHuo",
+          "extKind": "none",
+          "sourceApiClass": "HuaHuo",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 32,
+          "key": "liubai",
+          "name": "📄┆留白┆APP",
+          "originalApi": "csp_LiuBai",
+          "extKind": "none",
+          "sourceApiClass": "LiuBai",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 33,
+          "key": "Rebo",
+          "name": "🍓┆热播┆APP",
+          "originalApi": "csp_AppRJ",
+          "extKind": "object",
+          "sourceApiClass": "AppRJ",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 34,
+          "key": "竹隐",
+          "name": "🎋┆竹隐┆APP",
+          "originalApi": "csp_NiuLai",
+          "extKind": "opaque-string",
+          "sourceApiClass": "NiuLai",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 35,
+          "key": "玉阶",
+          "name": "🏛️┆玉阶┆APP",
+          "originalApi": "csp_NiuLai",
+          "extKind": "opaque-string",
+          "sourceApiClass": "NiuLai",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 36,
+          "key": "香篆",
+          "name": "🪔┆香篆┆APP",
+          "originalApi": "csp_NiuLai",
+          "extKind": "opaque-string",
+          "sourceApiClass": "NiuLai",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 37,
+          "key": "疏影",
+          "name": "🌺┆疏影┆APP",
+          "originalApi": "csp_AppUn",
+          "extKind": "opaque-string",
+          "sourceApiClass": "AppUn",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 38,
+          "key": "枕霜",
+          "name": "❄️┆枕霜┆APP",
+          "originalApi": "csp_AppUn",
+          "extKind": "opaque-string",
+          "sourceApiClass": "AppUn",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 39,
+          "key": "南枝",
+          "name": "🌳┆南枝┆APP",
+          "originalApi": "csp_AppUn",
+          "extKind": "opaque-string",
+          "sourceApiClass": "AppUn",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 40,
+          "key": "沐辞",
+          "name": "💧┆沐辞┆APP",
+          "originalApi": "csp_AppUn",
+          "extKind": "opaque-string",
+          "sourceApiClass": "AppUn",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "云视",
+      "count": 1,
+      "sites": [
+        {
+          "index": 57,
+          "key": "VideoX",
+          "name": "📺┆小北┆云视",
+          "originalApi": "csp_VideoX",
+          "extKind": "none",
+          "sourceApiClass": "VideoX",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "聚合",
+      "count": 1,
+      "sites": [
+        {
+          "index": 65,
+          "key": "DJHub",
+          "name": "🎭┆短剧┆聚合",
+          "originalApi": "csp_DJHub",
+          "extKind": "none",
+          "sourceApiClass": "DJHub",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "动漫",
+      "count": 7,
+      "sites": [
+        {
+          "index": 66,
+          "key": "AppGhg_ghg",
+          "name": "🪁┆纸鸢┆动漫",
+          "originalApi": "csp_AppGhg",
+          "extKind": "opaque-string",
+          "sourceApiClass": "AppGhg",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 67,
+          "key": "dadun",
+          "name": "😴┆打盹┆动漫",
+          "originalApi": "csp_DaDun",
+          "extKind": "opaque-string",
+          "sourceApiClass": "DaDun",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 68,
+          "key": "XingHui",
+          "name": "🌠┆星绘┆动漫",
+          "originalApi": "csp_XingHui",
+          "extKind": "opaque-string",
+          "sourceApiClass": "XingHui",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 69,
+          "key": "FanShu",
+          "name": "🍠┆番薯┆动漫",
+          "originalApi": "csp_FanShu",
+          "extKind": "opaque-string",
+          "sourceApiClass": "FanShu",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 70,
+          "key": "XgAnime",
+          "name": "🍉┆西瓜┆动漫",
+          "originalApi": "csp_XgAnime",
+          "extKind": "none",
+          "sourceApiClass": "XgAnime",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 71,
+          "key": "Manbo",
+          "name": "🕺┆曼波┆动漫",
+          "originalApi": "csp_AppGet",
+          "extKind": "opaque-string",
+          "sourceApiClass": "AppGet",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 72,
+          "key": "Gugu",
+          "name": "🐤┆咕咕┆动漫",
+          "originalApi": "csp_AppGet",
+          "extKind": "opaque-string",
+          "sourceApiClass": "AppGet",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "磁力",
+      "count": 2,
+      "sites": [
+        {
+          "index": 73,
+          "key": "Jianpian",
+          "name": "🧲┆荐片┆磁力",
+          "originalApi": "csp_Jianpian",
+          "extKind": "none",
+          "sourceApiClass": "Jianpian",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 74,
+          "key": "Xb6v",
+          "name": "🔋┆6V┆磁力",
+          "originalApi": "csp_Xb6v",
+          "extKind": "none",
+          "sourceApiClass": "Xb6v",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "搜索",
+      "count": 2,
+      "sites": [
+        {
+          "index": 75,
+          "key": "JSo",
+          "name": "🐾┆珈珈┆搜索",
+          "originalApi": "csp_JSo",
+          "extKind": "object",
+          "sourceApiClass": "JSo",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 76,
+          "key": "Tiu6",
+          "name": "🍭┆Tiu6┆搜索",
+          "originalApi": "csp_Tiu6",
+          "extKind": "object",
+          "sourceApiClass": "Tiu6",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "音乐",
+      "count": 4,
+      "sites": [
+        {
+          "index": 77,
+          "key": "Buguyy",
+          "name": "🐦┆布谷┆音乐",
+          "originalApi": "csp_Buguyy",
+          "extKind": "none",
+          "sourceApiClass": "Buguyy",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 78,
+          "key": "ChuXin",
+          "name": "💕┆初心┆音乐",
+          "originalApi": "csp_ChuXin",
+          "extKind": "none",
+          "sourceApiClass": "ChuXin",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 79,
+          "key": "aiting",
+          "name": "🎧┆爱听┆音乐",
+          "originalApi": "csp_AiTingMusic",
+          "extKind": "none",
+          "sourceApiClass": "AiTingMusic",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 80,
+          "key": "Music24bit",
+          "name": "🎼┆无损┆音乐",
+          "originalApi": "csp_Music24bit",
+          "extKind": "object",
+          "sourceApiClass": "Music24bit",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "少儿",
+      "count": 2,
+      "sites": [
+        {
+          "index": 81,
+          "key": "TuXiaoBei",
+          "name": "🐰┆小兔┆少儿",
+          "originalApi": "csp_TuXiaoBei",
+          "extKind": "none",
+          "sourceApiClass": "TuXiaoBei",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 82,
+          "key": "BeiLeHu",
+          "name": "🐯┆小虎┆少儿",
+          "originalApi": "csp_BeiLeHu",
+          "extKind": "none",
+          "sourceApiClass": "BeiLeHu",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "教育",
+      "count": 1,
+      "sites": [
+        {
+          "index": 83,
+          "key": "少儿教育",
+          "name": "🧒┆少儿┆教育",
+          "originalApi": "csp_Bili",
+          "extKind": "object",
+          "sourceApiClass": "Bili",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "课堂",
+      "count": 3,
+      "sites": [
+        {
+          "index": 84,
+          "key": "小学课堂",
+          "name": "📚┆小学┆课堂",
+          "originalApi": "csp_Bili",
+          "extKind": "object",
+          "sourceApiClass": "Bili",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 85,
+          "key": "初中课堂",
+          "name": "📐┆初中┆课堂",
+          "originalApi": "csp_Bili",
+          "extKind": "object",
+          "sourceApiClass": "Bili",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 86,
+          "key": "高中教育",
+          "name": "🎓┆高中┆课堂",
+          "originalApi": "csp_Bili",
+          "extKind": "object",
+          "sourceApiClass": "Bili",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "合集",
+      "count": 1,
+      "sites": [
+        {
+          "index": 87,
+          "key": "BiliHeji",
+          "name": "🎉┆笔璃┆合集",
+          "originalApi": "csp_Bili",
+          "extKind": "object",
+          "sourceApiClass": "Bili",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "歌曲",
+      "count": 1,
+      "sites": [
+        {
+          "index": 88,
+          "key": "BiliGequ",
+          "name": "🎉┆笔璃┆歌曲",
+          "originalApi": "csp_Bili",
+          "extKind": "object",
+          "sourceApiClass": "Bili",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "体育",
+      "count": 5,
+      "sites": [
+        {
+          "index": 89,
+          "key": "Kanqiu",
+          "name": "⚽┆看球┆体育",
+          "originalApi": "csp_Kanqiu",
+          "extKind": "url-or-text",
+          "sourceApiClass": "Kanqiu",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 90,
+          "key": "Sir88",
+          "name": "🏟️┆超全┆体育",
+          "originalApi": "csp_Sir88",
+          "extKind": "none",
+          "sourceApiClass": "Sir88",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 91,
+          "key": "QiutongTY",
+          "name": "🏀┆球通┆体育",
+          "originalApi": "csp_QiutongTY",
+          "extKind": "none",
+          "sourceApiClass": "QiutongTY",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 92,
+          "key": "GuaziTY",
+          "name": "🥜┆瓜子┆体育",
+          "originalApi": "csp_GuaziTY",
+          "extKind": "none",
+          "sourceApiClass": "GuaziTY",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 93,
+          "key": "919TY",
+          "name": "🏅┆919┆体育",
+          "originalApi": "csp_C919TY",
+          "extKind": "none",
+          "sourceApiClass": "C919TY",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "有声",
+      "count": 3,
+      "sites": [
+        {
+          "index": 94,
+          "key": "TingBook",
+          "name": "📻┆六月┆有声",
+          "originalApi": "csp_TingBook",
+          "extKind": "url-or-text",
+          "sourceApiClass": "TingBook",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 95,
+          "key": "TingBookJinXia",
+          "name": "🎙️┆堇夏┆有声",
+          "originalApi": "csp_TingBookJinXia",
+          "extKind": "url-or-text",
+          "sourceApiClass": "TingBookJinXia",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        },
+        {
+          "index": 96,
+          "key": "TingYou",
+          "name": "🎧┆听友┆有声",
+          "originalApi": "csp_TingYou",
+          "extKind": "none",
+          "sourceApiClass": "TingYou",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "市场",
+      "count": 1,
+      "sites": [
+        {
+          "index": 97,
+          "key": "Market",
+          "name": "🛒┆网盘┆市场",
+          "originalApi": "csp_Market",
+          "extKind": "object",
+          "sourceApiClass": "Market",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "接收",
+      "count": 1,
+      "sites": [
+        {
+          "index": 98,
+          "key": "push_agent",
+          "name": "💌┆推送┆接收",
+          "originalApi": "csp_Push",
+          "extKind": "none",
+          "sourceApiClass": "Push",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "媒体库",
+      "count": 1,
+      "sites": [
+        {
+          "index": 99,
+          "key": "Fishdrive",
+          "name": "🐠┆摸鱼┆媒体库",
+          "originalApi": "csp_FishDrive",
+          "extKind": "url-or-text",
+          "sourceApiClass": "FishDrive",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    },
+    {
+      "name": "壁纸库",
+      "count": 1,
+      "sites": [
+        {
+          "index": 100,
+          "key": "Wallpaper",
+          "name": "🖼️┆摸鱼┆壁纸库",
+          "originalApi": "csp_Wallpaper",
+          "extKind": "none",
+          "sourceApiClass": "Wallpaper",
+          "adapter": "pending",
+          "enabled": false,
+          "verification": "not-tested",
+          "reason": "上游为专有 type:3 Spider；尚未获得对应类的公开实现协议，不能直接用通用 CMS 适配器代替。"
+        }
+      ]
+    }
+  ],
+  "adapterPolicy": {
+    "doNotReuseUpstreamPrivateJar": true,
+    "doNotClaimUntestedSourcesAsWorking": true,
+    "supportedTarget": "自研 Youhuyan Spider API",
+    "activateOnlyAfter": "分类、搜索、详情、播放至少完成 API 测试；设备端验证后再标记播放器兼容",
+    "extHandling": "原始 ext 仅保留在上游镜像，不解密、不猜测其专有编码；新适配器只使用公开、可配置的参数"
+  }
+}
