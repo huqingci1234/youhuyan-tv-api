@@ -3231,6 +3231,6 @@
       ]
     }
   ],
-  "logo": "https://modelscope-resouces.oss-cn-zhangjiakou.aliyuncs.com/avatar%2Ff5309172-1af6-4c4f-a1c5-a4773a1cc718.gif",
+  "logo": "https://raw.githubusercontent.com/huqingci1234/youhuyan-tv-api/main/youhuyan-logo.svg",
   "danmaku": "http://127.0.0.1:5266/danmu/webhtv?name={name}&episode={episode}"
 }
