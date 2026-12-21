@@ -1,0 +1,57 @@
+{
+  "name": "我不是摸鱼儿（摸鱼儿）完整上游镜像",
+  "source": "https://6800.kstore.vip/fish.json",
+  "alternate_sources": [
+    "http://我不是.摸鱼儿.top",
+    "http://我不是.摸鱼儿.cc/",
+    "http://www.y456y.com",
+    "http://fish.y456y.com"
+  ],
+  "imported_at": "2026-12-21",
+  "format": "TVBox / 影视仓 JSON",
+  "preservation": "保留上游原始字段与顺序，不改写站点 key、name、api、ext、分类及全局配置。",
+  "counts": {
+    "sites": 101,
+    "site_types": {
+      "3": 101
+    },
+    "groups": {
+      "精选": 1,
+      "预告": 1,
+      "中心": 1,
+      "浏览": 1,
+      "共影": 1,
+      "琉璃": 1,
+      "盘搜": 1,
+      "短剧": 1,
+      "4K": 37,
+      "影视": 9,
+      "APP": 10,
+      "云视": 1,
+      "聚合": 1,
+      "动漫": 7,
+      "磁力": 2,
+      "搜索": 2,
+      "音乐": 4,
+      "少儿": 2,
+      "教育": 1,
+      "课堂": 3,
+      "合集": 1,
+      "歌曲": 1,
+      "体育": 5,
+      "有声": 3,
+      "市场": 1,
+      "接收": 1,
+      "媒体库": 1,
+      "壁纸库": 1
+    },
+    "lives": 1,
+    "parses": 0,
+    "flags": 0,
+    "ijk": 2
+  },
+  "files": {
+    "full_config": "../moyu.json"
+  },
+  "compatibility_note": "原配置依赖上游 spider JAR 中的 csp_* 类与部分 ext 参数。镜像保留其引用；不能仅凭 JSON 镜像宣称已由尤湖沿自研 JAR 实现全部类。"
+}
