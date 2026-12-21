@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "description": "本地探测任务配置示例；只填写你有权访问且允许自动请求的公开 API。",
+  "limits": {
+    "timeout_seconds": 12,
+    "max_response_bytes": 2097152,
+    "max_workers": 3,
+    "max_workers_hard_limit": 5
+  },
+  "verification_required": [
+    "home",
+    "category",
+    "search",
+    "detail",
+    "play"
+  ],
+  "publish_policy": "manual_review_only",
+  "sources": []
+}
