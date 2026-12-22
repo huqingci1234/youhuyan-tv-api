@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:16:03Z",
+  "updated_at": "2026-12-22T00:33:29Z",
   "mode": "vod_only",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "state": "refreshed",
       "upstream_sites": 160,
       "added_vod_sites": 0,
-      "skipped_spider_or_other_types": 141,
+      "skipped_spider_or_other_types": 143,
       "skipped_live_cloud_music_or_excluded": 0,
       "skipped_invalid_api": 0
     },
