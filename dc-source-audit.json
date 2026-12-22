@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "project": "尤湖沿多仓资源源站巡检",
+  "checkedAt": "2026-12-22",
+  "policy": "只登记来源状态；未验证兼容前不合并进 youhuyan.json 或 tvbox.json。type 3/JAR/JS/本地代理依赖单独适配。",
+  "sources": [
+    {
+      "name": "🚀小盒子",
+      "url": "http://xhztv.top/xhz",
+      "status": "fetched_dependency_heavy",
+      "detail": "可读取配置；以 type 3 爬虫站为主，依赖 Yoursmile.jar、JS 和外部站点；含直播/网盘等非目标条目，暂不导入。"
+    },
+    {
+      "name": "🐔肥猫",
+      "url": "http://我不是.肥猫.live/接口禁止贩卖",
+      "status": "not_verified",
+      "detail": "本轮未取得可验证配置；来源地址明确标注禁止贩卖，不镜像、不作为自有商业资源。"
+    },
+    {
+      "name": "🐟 摸 鱼",
+      "url": "http://我不是.摸鱼儿.top",
+      "status": "homepage_not_config",
+      "detail": "访问到的是导航主页，不是可直接解析的 JSON 配置；仓库已有 moyu.json 与 moyu-adaptation.json，不重复导入。"
+    },
+    {
+      "name": "🍯毒盒",
+      "url": "https://毒盒.com/tv",
+      "status": "not_verified",
+      "detail": "本轮抓取工具无法解析该域名地址，待确认规范配置地址。"
+    },
+    {
+      "name": "🍯PG线路",
+      "url": "https://git.acwing.com/iduoduo/orange/-/raw/main/jsm.json",
+      "status": "upstream_403",
+      "detail": "上游返回 HTTP 403，暂不可读取。"
+    },
+    {
+      "name": "🍯影视仓",
+      "url": "https://download.kstore.space/download/2883/nzk/nzk0722.json",
+      "status": "upstream_401",
+      "detail": "上游返回 HTTP 401，需要有效公开访问权限后再测。"
+    },
+    {
+      "name": "🦆神仙线路",
+      "url": "http://dp.sxtv.top:88/img",
+      "status": "not_verified",
+      "detail": "本轮抓取工具无法识别该地址格式，待确认实际配置文件地址。"
+    },
+    {
+      "name": "🦆俊于",
+      "url": "http://home.jundie.top:81/top98.json",
+      "status": "fetched_dependency_heavy",
+      "detail": "可读取 JSON，但包含 spider/JAR、直播列表和规则依赖；需拆分 VOD 与直播后再适配。"
+    },
+    {
+      "name": "😹影视资源",
+      "url": "http://bp.tvbox.cam",
+      "status": "not_vod_config",
+      "detail": "返回网页说明及外部下载引导，不是 TVBox JSON 站点配置，暂不导入。"
+    },
+    {
+      "name": "😹玄珠",
+      "url": "https://jihulab.com/xuanzhuapp/xzys/-/raw/main/xzvip.json",
+      "status": "upstream_403",
+      "detail": "上游返回 HTTP 403，暂不可读取。"
+    },
+    {
+      "name": "😹吾爱",
+      "url": "http://52pan.top:81/api/v3/file/get/174964/%E5%90%BE%E7%88%B1%E8%AF%84%E6%B5%8B.m3u?sign=rPssLoffquDXszCARt6UNF8MobSa1FA27XomzOluJBY%3D%3A0",
+      "status": "upstream_403",
+      "detail": "上游返回 HTTP 403，且为 M3U 类型，不属于标准 VOD JSON。"
+    },
+    {
+      "name": "😹动漫城",
+      "url": "https://www.yingm.cc/dm/dm.json",
+      "status": "fetched_dependency_heavy",
+      "detail": "可读取 JSON；包含 fan.jar、JS 爬虫及部分直接 API，后续只筛选可独立使用的 VOD API。"
+    },
+    {
+      "name": "🚀喵影视",
+      "url": "http://meowtv.cn/tv",
+      "status": "not_verified",
+      "detail": "本轮抓取工具无法解析该地址，待确认实际配置文件地址。"
+    },
+    {
+      "name": "🚀摸鱼",
+      "url": "http://我不是.摸鱼儿.top",
+      "status": "homepage_not_config",
+      "detail": "与“🐟 摸 鱼”重复；仓库已有摸鱼配置，不重复导入。"
+    },
+    {
+      "name": "🚀小马",
+      "url": "https://szyyds.cn/tv/x.json",
+      "status": "fetched_dependency_heavy",
+      "detail": "可读取 JSON，混合 type 0/1/3、spider/JAR、网盘及本地依赖；需严格过滤并单独适配。"
+    },
+    {
+      "name": "🦉飘零",
+      "url": "https://100km.top/0",
+      "status": "upstream_404",
+      "detail": "上游返回 HTTP 404。"
+    },
+    {
+      "name": "🐹dxawi",
+      "url": "https://dxawi.github.io/0/0.json",
+      "status": "fetched_mixed_config",
+      "detail": "可读取 JSON，混合 type 0/1/3、spider、直播和本地代理引用；需筛选独立 VOD API。"
+    },
+    {
+      "name": "🍯HG",
+      "url": "https://api.hgyx.vip/hgyx.json",
+      "status": "fetched_mixed_config",
+      "detail": "可读取配置，包含直接 VOD API、JS/JAR 爬虫及解析服务；解析服务和带密钥参数不复制，只筛选公开 VOD API。"
+    }
+  ]
+}
