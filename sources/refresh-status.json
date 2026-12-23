@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:46:00Z",
+  "updated_at": "2026-12-23T22:55:42Z",
   "mode": "vod_only",
   "sources": [
     {
@@ -7,9 +7,9 @@
       "name": "牛虎 TVBox",
       "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
       "state": "refreshed",
-      "upstream_sites": 197,
+      "upstream_sites": 198,
       "added_vod_sites": 0,
-      "skipped_spider_or_other_types": 175,
+      "skipped_spider_or_other_types": 176,
       "skipped_live_cloud_music_or_excluded": 0,
       "skipped_invalid_api": 0
     },
@@ -20,7 +20,7 @@
       "state": "refreshed",
       "upstream_sites": 160,
       "added_vod_sites": 0,
-      "skipped_spider_or_other_types": 141,
+      "skipped_spider_or_other_types": 143,
       "skipped_live_cloud_music_or_excluded": 0,
       "skipped_invalid_api": 0
     },
